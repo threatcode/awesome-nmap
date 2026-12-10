@@ -31,6 +31,18 @@ All notable changes to this project are documented here. This project follows a 
 - New verified catalog entries: ZMap, Nuclei, sslscan, testssl.sh, xmltodict,
   defusedxml, Dradis CE, Faraday, the Nmap service-probes file-format reference,
   TryHackMe, and Hack The Box.
+- Fifty-four additional verified catalog entries checked on 2026-12-11:
+  25 tools (ZGrab2, Amass, Subfinder, httpx, Katana, dnsx, Shuffledns, tlsx,
+  asnmap, uncover, arp-scan, Massdns, DNSRecon, Enum4linux-ng, ike-scan,
+  hping3, Nikto, WPScan, OWASP ZAP, theHarvester, SpiderFoot, gowitness,
+  Wapiti, EyeWitness, and sqlmap at high risk), Nping and Ncrack under
+  official, 10 libraries (Scapy, Impacket, dnspython, Paramiko, Netmiko,
+  PySNMP, SSLyze, ncclient, NAPALM, Netaddr), 11 datasets/collections
+  (SecLists, PayloadsAllTheThings, nuclei-templates, MITRE ATT&CK STIX,
+  Sigma, GTFOBins, LOLBAS, Atomic Red Team, Exploit-DB, CISA KEV, FIRST
+  EPSS), and 6 learning resources (PortSwigger Academy, OverTheWire Bandit,
+  Root-Me, OWASP WSTG, an Nmap cheat sheet, HackTricks). Catalog now has
+  138 entries.
 - `awesome_nmap.duplicates` duplicate detection (IDs, normalized URLs,
   repositories, names) and `awesome-nmap duplicates` command.
 - `awesome_nmap.audit` metadata audit reports and `awesome-nmap audit metadata`.

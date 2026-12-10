@@ -114,3 +114,290 @@
   verification:
     status: verified
     checked_on: '2026-12-11'
+- id: scapy
+  name: Scapy
+  description: A powerful Python packet-manipulation library for crafting, sniffing, and dissecting network
+    packets.
+  url: https://github.com/secdev/scapy
+  category: libraries
+  type: library
+  tags:
+  - python
+  - packet-crafting
+  - protocols
+  upstream:
+    repository: 'https://github.com/secdev/scapy'
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: impacket
+  name: Impacket
+  description: A Python library for working with network protocols, widely used for authorized Windows
+    protocol analysis and security research.
+  url: https://github.com/fortra/impacket
+  category: libraries
+  type: library
+  tags:
+  - python
+  - protocols
+  - windows
+  upstream:
+    repository: 'https://github.com/fortra/impacket'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: dnspython
+  name: dnspython
+  description: A comprehensive DNS toolkit for Python supporting queries, zone transfers, dynamic updates,
+    and name resolution.
+  url: https://github.com/rthalley/dnspython
+  category: libraries
+  type: library
+  tags:
+  - python
+  - dns
+  - resolver
+  upstream:
+    repository: 'https://github.com/rthalley/dnspython'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: paramiko
+  name: Paramiko
+  description: A Python implementation of SSHv2 for secure connections, SFTP, and command execution.
+  url: https://github.com/paramiko/paramiko
+  category: libraries
+  type: library
+  tags:
+  - python
+  - ssh
+  - sftp
+  upstream:
+    repository: 'https://github.com/paramiko/paramiko'
+    license: LGPL-2.1
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: netmiko
+  name: Netmiko
+  description: A Python library that simplifies SSH connections to network devices for automation
+    workflows.
+  url: https://github.com/ktbyers/netmiko
+  category: libraries
+  type: library
+  tags:
+  - python
+  - ssh
+  - network-automation
+  upstream:
+    repository: 'https://github.com/ktbyers/netmiko'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: pysnmp
+  name: PySNMP
+  description: A Python library for SNMP operations across SNMPv1/v2c/v3, maintained in the lextudio fork.
+  url: https://github.com/lextudio/pysnmp
+  category: libraries
+  type: library
+  tags:
+  - python
+  - snmp
+  - monitoring
+  upstream:
+    repository: 'https://github.com/lextudio/pysnmp'
+    license: BSD-2-Clause
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: sslyze
+  name: SSLyze
+  description: A fast and thorough Python TLS/SSL scanning library for testing cipher suites, certificates,
+    and known TLS vulnerabilities.
+  url: https://github.com/nabla-c0d3/sslyze
+  category: libraries
+  type: library
+  tags:
+  - python
+  - tls
+  - ssl
+  upstream:
+    repository: 'https://github.com/nabla-c0d3/sslyze'
+    license: AGPL-3.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ncclient
+  name: ncclient
+  description: A Python library for interacting with network devices via NETCONF/RESTCONF.
+  url: https://github.com/ncclient/ncclient
+  category: libraries
+  type: library
+  tags:
+  - python
+  - netconf
+  - network-automation
+  upstream:
+    repository: 'https://github.com/ncclient/ncclient'
+    license: Apache-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: napalm
+  name: NAPALM
+  description: An API that provides a normalized, multi-vendor network device configuration model for
+    automation.
+  url: https://github.com/napalm-automation/napalm
+  category: libraries
+  type: library
+  tags:
+  - python
+  - network-automation
+  - multi-vendor
+  upstream:
+    repository: 'https://github.com/napalm-automation/napalm'
+    license: Apache-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: netaddr
+  name: Netaddr
+  description: A Python library for manipulating and performing network address calculations on IP
+    addresses, subnets, and ranges.
+  url: https://github.com/netaddr/netaddr
+  category: libraries
+  type: library
+  tags:
+  - python
+  - ip-addresses
+  - subnets
+  upstream:
+    repository: 'https://github.com/netaddr/netaddr'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: maintenance
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

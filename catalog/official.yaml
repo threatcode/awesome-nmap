@@ -107,3 +107,67 @@
   verification:
     status: verified
     checked_on: '2026-12-11'
+- id: nping
+  name: Nping
+  description: An open-source tool for generating network packets for probing, analysis, and response-time
+    measurement; part of the Nmap project.
+  url: https://nmap.org/nping/
+  category: official
+  type: tool
+  tags:
+  - packet-crafting
+  - probing
+  - nmap-suite
+  upstream:
+    repository: 'https://github.com/nmap/nmap'
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    - bsd
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ncrack
+  name: Ncrack
+  description: A high-speed network authentication cracking tool for auditing password strength of SSH,
+    FTP, Telnet, HTTP, SMB, POP3, and other services; use only with explicit authorization.
+  url: https://nmap.org/ncrack/
+  category: official
+  type: tool
+  tags:
+  - authentication-auditing
+  - brute-force
+  - nmap-suite
+  upstream:
+    repository: 'https://github.com/nmap/nmap'
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    - bsd
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

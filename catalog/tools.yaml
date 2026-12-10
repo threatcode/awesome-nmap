@@ -239,3 +239,748 @@
   verification:
     status: verified
     checked_on: '2026-12-11'
+- id: zgrab2
+  name: ZGrab2
+  description: A fast, modular TLS and application-layer service scanner from the ZMap project, used for
+    large-scale internet measurement.
+  url: https://github.com/zmap/zgrab2
+  category: tools
+  type: tool
+  tags:
+  - tls-scanning
+  - internet-measurement
+  - zmap
+  upstream:
+    repository: 'https://github.com/zmap/zgrab2'
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: amass
+  name: OWASP Amass
+  description: An open-source attack surface mapping and external asset discovery tool maintained by OWASP.
+  url: https://github.com/owasp-amass/amass
+  category: tools
+  type: tool
+  tags:
+  - attack-surface
+  - subdomain-enumeration
+  - owasp
+  upstream:
+    repository: 'https://github.com/owasp-amass/amass'
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: subfinder
+  name: Subfinder
+  description: A fast subdomain enumeration tool from ProjectDiscovery designed for passive and active
+    asset discovery.
+  url: https://github.com/projectdiscovery/subfinder
+  category: tools
+  type: tool
+  tags:
+  - subdomain-enumeration
+  - projectdiscovery
+  - reconnaissance
+  upstream:
+    repository: 'https://github.com/projectdiscovery/subfinder'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: httpx
+  name: httpx
+  description: An HTTP probing and technology-detection tool from ProjectDiscovery for inspecting web
+    servers and endpoints.
+  url: https://github.com/projectdiscovery/httpx
+  category: tools
+  type: tool
+  tags:
+  - http-probing
+  - fingerprinting
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/httpx'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: katana
+  name: Katana
+  description: A next-generation web crawling and spidering tool from ProjectDiscovery for mapping site
+    structure and endpoints.
+  url: https://github.com/projectdiscovery/katana
+  category: tools
+  type: tool
+  tags:
+  - web-crawling
+  - spidering
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/katana'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: dnsx
+  name: dnsx
+  description: A DNS toolkit from ProjectDiscovery for DNS record lookups, brute-forcing, and service
+    discovery.
+  url: https://github.com/projectdiscovery/dnsx
+  category: tools
+  type: tool
+  tags:
+  - dns
+  - brute-force
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/dnsx'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: shuffledns
+  name: Shuffledns
+  description: A high-performance wildcard-aware subdomain bruteforcing tool from ProjectDiscovery.
+  url: https://github.com/projectdiscovery/shuffledns
+  category: tools
+  type: tool
+  tags:
+  - subdomain-bruteforce
+  - dns
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/shuffledns'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: tlsx
+  name: tlsx
+  description: A fast TLS grabber and analyzer from ProjectDiscovery for inspecting TLS certificates and
+    cipher configurations.
+  url: https://github.com/projectdiscovery/tlsx
+  category: tools
+  type: tool
+  tags:
+  - tls
+  - certificate-analysis
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/tlsx'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: asnmap
+  name: asnmap
+  description: A CLI and library from ProjectDiscovery for ASN and IP-range lookups used in perimeter
+    mapping.
+  url: https://github.com/projectdiscovery/asnmap
+  category: tools
+  type: tool
+  tags:
+  - asn
+  - ip-range
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/asnmap'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: uncover
+  name: uncover
+  description: A wrapper around internet search engines from ProjectDiscovery for discovering exposed
+    assets associated with a target.
+  url: https://github.com/projectdiscovery/uncover
+  category: tools
+  type: tool
+  tags:
+  - osint
+  - asset-discovery
+  - projectdiscovery
+  upstream:
+    repository: 'https://github.com/projectdiscovery/uncover'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: arp-scan
+  name: arp-scan
+  description: An ARP-scanning tool that discovers and fingerprints hosts on a local network segment.
+  url: https://github.com/royhills/arp-scan
+  category: tools
+  type: tool
+  tags:
+  - arp-scan
+  - lan-discovery
+  - fingerprinting
+  upstream:
+    repository: 'https://github.com/royhills/arp-scan'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: massdns
+  name: Massdns
+  description: A high-performance DNS stub resolver used to mass-resolve large DNS lists during
+    reconnaissance.
+  url: https://github.com/blechschmidt/massdns
+  category: tools
+  type: tool
+  tags:
+  - dns
+  - mass-resolution
+  - reconnaissance
+  upstream:
+    repository: 'https://github.com/blechschmidt/massdns'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: dnsrecon
+  name: DNSRecon
+  description: A Python DNS enumeration tool supporting standard and zone-transfer-based name enumeration.
+  url: https://github.com/darkoperator/dnsrecon
+  category: tools
+  type: tool
+  tags:
+  - dns-enumeration
+  - zone-transfer
+  - python
+  upstream:
+    repository: 'https://github.com/darkoperator/dnsrecon'
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: enum4linux-ng
+  name: Enum4linux-ng
+  description: A modern fork of enum4linux for enumerating information from Windows/Samba systems via SMB,
+    LDAP, and RPC.
+  url: https://github.com/cddmp/enum4linux-ng
+  category: tools
+  type: tool
+  tags:
+  - windows-enumeration
+  - smb
+  - samba
+  upstream:
+    repository: 'https://github.com/cddmp/enum4linux-ng'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ike-scan
+  name: ike-scan
+  description: A command-line and library tool for discovering and fingerprinting IKE VPN servers.
+  url: https://github.com/royhills/ike-scan
+  category: tools
+  type: tool
+  tags:
+  - ike
+  - vpn
+  - fingerprinting
+  upstream:
+    repository: 'https://github.com/royhills/ike-scan'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: hping3
+  name: hping3
+  description: A network tool for sending custom TCP/IP packets and analyzing responses across protocols.
+  url: https://www.hping.org/
+  category: tools
+  type: tool
+  tags:
+  - packet-crafting
+  - firewall-auditing
+  - tcp-udp
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nikto
+  name: Nikto
+  description: A classic web server scanner that checks for dangerous files, outdated server software, and
+    common misconfigurations.
+  url: https://github.com/sullo/nikto
+  category: tools
+  type: tool
+  tags:
+  - web-scanner
+  - vulnerability-checks
+  - perl
+  upstream:
+    repository: 'https://github.com/sullo/nikto'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - perl
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: sqlmap
+  name: sqlmap
+  description: An automated SQL injection detection and exploitation tool; intended strictly for authorized
+    security assessments.
+  url: https://github.com/sqlmapproject/sqlmap
+  category: tools
+  type: tool
+  tags:
+  - sqli
+  - web-security
+  - exploitation
+  upstream:
+    repository: 'https://github.com/sqlmapproject/sqlmap'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: wpscan
+  name: WPScan
+  description: A WordPress-focused security scanner that enumerates plugins, themes, users, and known
+    vulnerabilities.
+  url: https://github.com/wpscanteam/wpscan
+  category: tools
+  type: tool
+  tags:
+  - wordpress
+  - cms-scanning
+  - ruby
+  upstream:
+    repository: 'https://github.com/wpscanteam/wpscan'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - ruby
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: zaproxy
+  name: OWASP ZAP
+  description: The OWASP Zed Attack Proxy, an open-source web application security scanner and proxy.
+  url: https://github.com/zaproxy/zaproxy
+  category: tools
+  type: tool
+  tags:
+  - web-scanner
+  - proxy
+  - owasp
+  upstream:
+    repository: 'https://github.com/zaproxy/zaproxy'
+    license: Apache-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - java
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: theharvester
+  name: theHarvester
+  description: An OSINT tool that gathers e-mails, subdomains, hosts, employee names, and open ports from
+    public sources.
+  url: https://github.com/laramies/theHarvester
+  category: tools
+  type: tool
+  tags:
+  - osint
+  - subdomain-enumeration
+  - emails
+  upstream:
+    repository: 'https://github.com/laramies/theHarvester'
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: spiderfoot
+  name: SpiderFoot
+  description: An open-source OSINT automation platform that correlates data from hundreds of public
+    sources.
+  url: https://github.com/smicallef/spiderfoot
+  category: tools
+  type: tool
+  tags:
+  - osint
+  - automation
+  - correlation
+  upstream:
+    repository: 'https://github.com/smicallef/spiderfoot'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: gowitness
+  name: gowitness
+  description: A web screenshot utility that captures visual records of discovered web assets.
+  url: https://github.com/sensepost/gowitness
+  category: tools
+  type: tool
+  tags:
+  - screenshots
+  - web-imaging
+  - sensepost
+  upstream:
+    repository: 'https://github.com/sensepost/gowitness'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: wapiti
+  name: Wapiti
+  description: A web application vulnerability scanner that crawls sites and audits for common web flaws.
+  url: https://github.com/wapiti-scanner/wapiti
+  category: tools
+  type: tool
+  tags:
+  - web-scanner
+  - crawler
+  - python
+  upstream:
+    repository: 'https://github.com/wapiti-scanner/wapiti'
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: eyewitness
+  name: EyeWitness
+  description: A tool for capturing screenshots, HTTP headers, and metadata from web hosts for
+    attack-surface review.
+  url: https://github.com/RedSiege/EyeWitness
+  category: tools
+  type: tool
+  tags:
+  - screenshots
+  - web-imaging
+  - reconnaissance
+  upstream:
+    repository: 'https://github.com/RedSiege/EyeWitness'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

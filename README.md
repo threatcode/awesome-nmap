@@ -58,9 +58,20 @@ awesome-nmap generate --check
 
 ### Datasets and fingerprints
 
+- [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) — A library of small, portable tests mapped to MITRE ATT&CK techniques for validating security controls. (`verified`; risk: `informational`).
+- [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — The CISA catalog of vulnerabilities known to be actively exploited, useful for prioritizing remediation. (`verified`; risk: `informational`).
+- [Exploit-DB](https://exploit-db.com/) — A public archive of exploits and vulnerable software for security research and authorized penetration testing. (`verified`; risk: `moderate`).
+- [FIRST EPSS](https://www.first.org/epss/) — The Exploit Prediction Scoring System by FIRST, providing probabilistic scores that a CVE will be exploited in the wild. (`verified`; risk: `informational`).
+- [GTFOBins](https://gtfobins.github.io/) — A curated list of Unix binaries that can be used to bypass local security restrictions in authorized assessments. (`verified`; risk: `informational`).
+- [LOLBAS](https://lolbas-project.github.io/) — A catalog of living-off-the-land binaries, scripts, and libraries on Windows used for authorized security testing. (`verified`; risk: `informational`).
+- [MITRE ATT&CK](https://github.com/mitre-attack/attack-stix-data) — The MITRE ATT&CK knowledge base of adversary tactics and techniques, distributed as STIX data. (`verified`; risk: `informational`).
 - [Nmap OS detection reference](https://nmap.org/book/osdetect.html) — The official documentation describing Nmap operating-system detection and fingerprint interpretation. (`verified`; risk: `informational`).
 - [Nmap service and version detection reference](https://nmap.org/book/vscan.html) — The official documentation describing service probes and version detection behavior. (`verified`; risk: `informational`).
 - [Nmap service probes file format](https://nmap.org/book/vscan-fileformat.html) — Official documentation for the nmap-service-probes file that defines service and version detection probes. (`verified`; risk: `informational`).
+- [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates) — The official, continuously updated template repository for the Nuclei vulnerability scanner. (`verified`; risk: `informational`).
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) — A community-driven repository of useful payloads, bypass techniques, and cheat sheets for web application security testing. (`verified`; risk: `informational`).
+- [SecLists](https://github.com/danielmiessler/SecLists) — A large collection of security-related wordlists, fuzzing payloads, usernames, and directory listings for authorized testing. (`verified`; risk: `informational`).
+- [Sigma](https://github.com/SigmaHQ/sigma) — A generic, open signature format for describing log events used in detection engineering and SIEM rules. (`verified`; risk: `informational`).
 
 ### Integrations
 
@@ -71,15 +82,31 @@ awesome-nmap generate --check
 
 - [Awesome manifesto](https://github.com/sindresorhus/awesome/blob/main/awesome.md) — The curation principles for high-quality Awesome lists, including relevance, descriptions, and licensing. (`verified`; risk: `informational`).
 - [Hack The Box](https://www.hackthebox.com/) — Cybersecurity training platform offering controlled machines and challenges for practicing reconnaissance and enumeration. (`verified`; risk: `informational`).
+- [HackTricks](https://hacktricks.wiki/) — A collaborative knowledge base of penetration testing techniques, tools, and methodologies. (`verified`; risk: `informational`).
+- [Nmap Cheat Sheet](https://stationx.net/nmap-cheat-sheet/) — A practical reference of common Nmap commands, flags, and scanning workflows maintained by StationX. (`verified`; risk: `informational`).
 - [Nmap reference guide](https://nmap.org/book/man.html) — The official Nmap reference guide describing command-line options, scan techniques, and output. (`verified`; risk: `informational`).
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) — A wargame that teaches Linux command-line and security fundamentals through progressive challenges. (`verified`; risk: `informational`).
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) — The OWASP guide describing a framework and test cases for web application security testing. (`verified`; risk: `informational`).
 - [Port scanning techniques](https://nmap.org/book/man-port-scanning-techniques.html) — The official documentation describing Nmap port scanning techniques, timing, and firewall interaction. (`verified`; risk: `informational`).
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Free, hands-on web security training labs maintained by PortSwigger covering vulnerability classes and exploitation concepts. (`verified`; risk: `informational`).
+- [Root-Me](https://www.root-me.org/) — A community platform of cybersecurity challenges covering network, web, crypto, and programming topics. (`verified`; risk: `informational`).
 - [TryHackMe](https://tryhackme.com/) — Hands-on cybersecurity training platform with guided rooms and labs covering network and web fundamentals. (`verified`; risk: `informational`).
 
 ### Libraries and parsers
 
 - [defusedxml](https://github.com/tiran/defusedxml) — Python XML parsing helpers that restrict entity expansion and other attacks when processing untrusted XML such as scan output. (`verified`; risk: `informational`).
+- [dnspython](https://github.com/rthalley/dnspython) — A comprehensive DNS toolkit for Python supporting queries, zone transfers, dynamic updates, and name resolution. (`verified`; risk: `informational`).
+- [Impacket](https://github.com/fortra/impacket) — A Python library for working with network protocols, widely used for authorized Windows protocol analysis and security research. (`verified`; risk: `moderate`).
 - [libnmap](https://github.com/savon-noir/python-libnmap) — A Python library for parsing Nmap output and building related network inventory workflows. (`verified`; risk: `informational`).
+- [NAPALM](https://github.com/napalm-automation/napalm) — An API that provides a normalized, multi-vendor network device configuration model for automation. (`verified`; risk: `moderate`).
+- [ncclient](https://github.com/ncclient/ncclient) — A Python library for interacting with network devices via NETCONF/RESTCONF. (`verified`; risk: `moderate`).
+- [Netaddr](https://github.com/netaddr/netaddr) — A Python library for manipulating and performing network address calculations on IP addresses, subnets, and ranges. (`verified`; risk: `informational`).
+- [Netmiko](https://github.com/ktbyers/netmiko) — A Python library that simplifies SSH connections to network devices for automation workflows. (`verified`; risk: `moderate`).
+- [Paramiko](https://github.com/paramiko/paramiko) — A Python implementation of SSHv2 for secure connections, SFTP, and command execution. (`verified`; risk: `moderate`).
+- [PySNMP](https://github.com/lextudio/pysnmp) — A Python library for SNMP operations across SNMPv1/v2c/v3, maintained in the lextudio fork. (`verified`; risk: `moderate`).
 - [python-nmap](https://github.com/home-assistant-libs/python-nmap) — A Python library that provides an interface for interacting with Nmap and parsing its results. (`verified`; risk: `moderate`).
+- [Scapy](https://github.com/secdev/scapy) — A powerful Python packet-manipulation library for crafting, sniffing, and dissecting network packets. (`verified`; risk: `moderate`).
+- [SSLyze](https://github.com/nabla-c0d3/sslyze) — A fast and thorough Python TLS/SSL scanning library for testing cipher suites, certificates, and known TLS vulnerabilities. (`verified`; risk: `moderate`).
 - [xmltodict](https://github.com/martinblech/xmltodict) — Python library that converts XML documents to dictionaries and back; a lightweight option for simple Nmap XML processing. (`verified`; risk: `informational`).
 
 ### Nmap Scripting Engine (NSE)
@@ -139,10 +166,12 @@ awesome-nmap generate --check
 
 ### Official resources
 
+- [Ncrack](https://nmap.org/ncrack/) — A high-speed network authentication cracking tool for auditing password strength of SSH, FTP, Telnet, HTTP, SMB, POP3, and other services; use only with explicit authorization. (`verified`; risk: `high`).
 - [Nmap documentation](https://nmap.org/docs.html) — The official documentation index for Nmap installation, usage, reference material, and related topics. (`verified`; risk: `informational`).
 - [Nmap Network Scanning book](https://nmap.org/book/) — The official online book covering Nmap discovery, port scanning, service detection, and output. (`verified`; risk: `informational`).
 - [Nmap official website](https://nmap.org/) — The official home of Nmap, including downloads, documentation, news, and project information. (`verified`; risk: `informational`).
 - [Nmap source repository](https://github.com/nmap/nmap) — The upstream source repository for Nmap and its maintained project files. (`verified`; risk: `informational`).
+- [Nping](https://nmap.org/nping/) — An open-source tool for generating network packets for probing, analysis, and response-time measurement; part of the Nmap project. (`verified`; risk: `moderate`).
 
 ### Reporting and visualization
 
@@ -153,13 +182,38 @@ awesome-nmap generate --check
 
 ### Tools
 
+- [arp-scan](https://github.com/royhills/arp-scan) — An ARP-scanning tool that discovers and fingerprints hosts on a local network segment. (`verified`; risk: `moderate`).
+- [asnmap](https://github.com/projectdiscovery/asnmap) — A CLI and library from ProjectDiscovery for ASN and IP-range lookups used in perimeter mapping. (`verified`; risk: `moderate`).
+- [DNSRecon](https://github.com/darkoperator/dnsrecon) — A Python DNS enumeration tool supporting standard and zone-transfer-based name enumeration. (`verified`; risk: `moderate`).
+- [dnsx](https://github.com/projectdiscovery/dnsx) — A DNS toolkit from ProjectDiscovery for DNS record lookups, brute-forcing, and service discovery. (`verified`; risk: `moderate`).
+- [Enum4linux-ng](https://github.com/cddmp/enum4linux-ng) — A modern fork of enum4linux for enumerating information from Windows/Samba systems via SMB, LDAP, and RPC. (`verified`; risk: `moderate`).
+- [EyeWitness](https://github.com/RedSiege/EyeWitness) — A tool for capturing screenshots, HTTP headers, and metadata from web hosts for attack-surface review. (`verified`; risk: `moderate`).
+- [gowitness](https://github.com/sensepost/gowitness) — A web screenshot utility that captures visual records of discovered web assets. (`verified`; risk: `moderate`).
+- [hping3](https://www.hping.org/) — A network tool for sending custom TCP/IP packets and analyzing responses across protocols. (`verified`; risk: `moderate`).
+- [httpx](https://github.com/projectdiscovery/httpx) — An HTTP probing and technology-detection tool from ProjectDiscovery for inspecting web servers and endpoints. (`verified`; risk: `moderate`).
+- [ike-scan](https://github.com/royhills/ike-scan) — A command-line and library tool for discovering and fingerprinting IKE VPN servers. (`verified`; risk: `moderate`).
+- [Katana](https://github.com/projectdiscovery/katana) — A next-generation web crawling and spidering tool from ProjectDiscovery for mapping site structure and endpoints. (`verified`; risk: `moderate`).
 - [Masscan](https://github.com/robertdavidgraham/masscan) — A high-speed port scanner; use only with carefully scoped authorization and rate controls. (`verified`; risk: `high`).
+- [Massdns](https://github.com/blechschmidt/massdns) — A high-performance DNS stub resolver used to mass-resolve large DNS lists during reconnaissance. (`verified`; risk: `moderate`).
 - [Naabu](https://github.com/projectdiscovery/naabu) — A port scanning tool from ProjectDiscovery that can be used in an authorized asset-discovery workflow. (`verified`; risk: `moderate`).
+- [Nikto](https://github.com/sullo/nikto) — A classic web server scanner that checks for dangerous files, outdated server software, and common misconfigurations. (`verified`; risk: `moderate`).
 - [Nmap](https://nmap.org/download.html) — A network discovery and security auditing utility used for host discovery and service inventory. (`verified`; risk: `moderate`).
 - [Nuclei](https://github.com/projectdiscovery/nuclei) — Template-based vulnerability scanner from ProjectDiscovery for authorized security assessments. (`verified`; risk: `high`).
+- [OWASP Amass](https://github.com/owasp-amass/amass) — An open-source attack surface mapping and external asset discovery tool maintained by OWASP. (`verified`; risk: `moderate`).
+- [OWASP ZAP](https://github.com/zaproxy/zaproxy) — The OWASP Zed Attack Proxy, an open-source web application security scanner and proxy. (`verified`; risk: `moderate`).
 - [RustScan](https://github.com/bee-san/RustScan) — A fast port scanner designed to identify open ports and hand results to Nmap for service enumeration. (`verified`; risk: `moderate`).
+- [Shuffledns](https://github.com/projectdiscovery/shuffledns) — A high-performance wildcard-aware subdomain bruteforcing tool from ProjectDiscovery. (`verified`; risk: `moderate`).
+- [SpiderFoot](https://github.com/smicallef/spiderfoot) — An open-source OSINT automation platform that correlates data from hundreds of public sources. (`verified`; risk: `moderate`).
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) — An automated SQL injection detection and exploitation tool; intended strictly for authorized security assessments. (`verified`; risk: `high`).
 - [sslscan](https://github.com/rbsec/sslscan) — Command-line tool that probes SSL/TLS services and reports supported protocols and cipher suites. (`verified`; risk: `moderate`).
+- [Subfinder](https://github.com/projectdiscovery/subfinder) — A fast subdomain enumeration tool from ProjectDiscovery designed for passive and active asset discovery. (`verified`; risk: `moderate`).
 - [testssl.sh](https://github.com/drwetter/testssl.sh) — Bash-based TLS/SSL testing tool that checks service configuration, certificates, and known vulnerabilities. (`verified`; risk: `moderate`).
+- [theHarvester](https://github.com/laramies/theHarvester) — An OSINT tool that gathers e-mails, subdomains, hosts, employee names, and open ports from public sources. (`verified`; risk: `moderate`).
+- [tlsx](https://github.com/projectdiscovery/tlsx) — A fast TLS grabber and analyzer from ProjectDiscovery for inspecting TLS certificates and cipher configurations. (`verified`; risk: `moderate`).
+- [uncover](https://github.com/projectdiscovery/uncover) — A wrapper around internet search engines from ProjectDiscovery for discovering exposed assets associated with a target. (`verified`; risk: `moderate`).
+- [Wapiti](https://github.com/wapiti-scanner/wapiti) — A web application vulnerability scanner that crawls sites and audits for common web flaws. (`verified`; risk: `moderate`).
+- [WPScan](https://github.com/wpscanteam/wpscan) — A WordPress-focused security scanner that enumerates plugins, themes, users, and known vulnerabilities. (`verified`; risk: `moderate`).
+- [ZGrab2](https://github.com/zmap/zgrab2) — A fast, modular TLS and application-layer service scanner from the ZMap project, used for large-scale internet measurement. (`verified`; risk: `moderate`).
 - [ZMap](https://github.com/zmap/zmap) — A fast single-packet network scanner designed for large-scale surveys; use only within an explicitly authorized scope. (`verified`; risk: `high`).
 
 <sub>Verification and risk labels describe this catalog's review metadata; they are not a safety guarantee or endorsement.</sub>
