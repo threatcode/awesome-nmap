@@ -35,7 +35,15 @@ All notable changes to this project are documented here. This project follows a 
 ### Changed
 - GitHub Actions workflows now pin third-party actions to immutable commit SHAs.
 - Validate workflow additionally runs duplicate detection and an export smoke check.
+- All 48 catalog entries verified against upstream sources on 2026-12-11;
+  upstream licenses recorded where confirmed via GitHub API or official pages
+  (GPL-3.0 for python-nmap and RustScan, MIT for naabu, AGPL-3.0 for masscan,
+  NPSL 0.95 for the Nmap source repo, CC0-1.0 for sindresorhus/awesome).
+- Fixed a broken URL: `nmap-port-scanning-techniques` now points to
+  `nmap.org/book/man-port-scanning-techniques.html` (the old
+  `port-scanning-techniques.html` path returned 404).
 
 ### Notes
-- Starter resources remain pending maintainer verification unless marked `verified`.
+- Catalog entries verified as of 2026-12-11; upstream licenses remain `null`
+  where verification was not possible (e.g. proprietary training platforms).
 - The existing root NPSL license must be preserved when applying this scaffold.

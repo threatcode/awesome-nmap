@@ -8,6 +8,7 @@
   - scanner
   - network-discovery
   - port-scanning
+  - nmap
   upstream:
     repository: null
     license: null
@@ -23,11 +24,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: rustscan
   name: RustScan
   description: A fast port scanner designed to identify open ports and hand results to Nmap for service
@@ -41,7 +42,7 @@
   - nmap-integration
   upstream:
     repository: https://github.com/bee-san/RustScan
-    license: null
+    license: GPL-3.0
   metadata:
     platforms:
     - linux
@@ -54,11 +55,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: naabu
   name: Naabu
   description: A port scanning tool from ProjectDiscovery that can be used in an authorized asset-discovery
@@ -84,11 +85,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: masscan
   name: Masscan
   description: A high-speed port scanner; use only with carefully scoped authorization and rate controls.
@@ -113,11 +114,11 @@
     level: high
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: zmap
   name: ZMap
   description: A fast single-packet network scanner designed for large-scale surveys; use only within

@@ -8,9 +8,10 @@
   - python
   - xml
   - bindings
+  - nmap
   upstream:
     repository: https://github.com/home-assistant-libs/python-nmap
-    license: null
+    license: GPL-3.0
   metadata:
     platforms:
     - cross-platform
@@ -21,11 +22,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: libnmap
   name: libnmap
   description: A Python library for parsing Nmap output and building related network inventory workflows.
@@ -49,11 +50,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: maintenance
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: xmltodict
   name: xmltodict
   description: Python library that converts XML documents to dictionaries and back; a lightweight

@@ -20,11 +20,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-documentation
   name: Nmap documentation
   description: The official documentation index for Nmap installation, usage, reference material, and
@@ -48,11 +48,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-book
   name: Nmap Network Scanning book
   description: The official online book covering Nmap discovery, port scanning, service detection, and
@@ -76,11 +76,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-source
   name: Nmap source repository
   description: The upstream source repository for Nmap and its maintained project files.
@@ -92,7 +92,7 @@
   - upstream
   upstream:
     repository: https://github.com/nmap/nmap
-    license: null
+    license: NPSL 0.95
   metadata:
     platforms:
     - cross-platform
@@ -102,8 +102,8 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'

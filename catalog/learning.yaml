@@ -20,16 +20,16 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-port-scanning-techniques
   name: Port scanning techniques
   description: The official documentation describing Nmap port scanning techniques, timing, and firewall
     interaction.
-  url: https://nmap.org/book/port-scanning-techniques.html
+  url: https://nmap.org/book/man-port-scanning-techniques.html
   category: learning
   type: documentation
   tags:
@@ -48,11 +48,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: awesome-manifesto
   name: Awesome manifesto
   description: The curation principles for high-quality Awesome lists, including relevance, descriptions,
@@ -65,7 +65,7 @@
   - contributing
   upstream:
     repository: https://github.com/sindresorhus/awesome/blob/main/awesome.md
-    license: null
+    license: CC0-1.0
   metadata:
     platforms:
     - cross-platform
@@ -75,11 +75,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: tryhackme
   name: TryHackMe
   description: Hands-on cybersecurity training platform with guided rooms and labs covering network
@@ -103,11 +103,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: hackthebox
   name: Hack The Box
   description: Cybersecurity training platform offering controlled machines and challenges for
@@ -131,8 +131,8 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'

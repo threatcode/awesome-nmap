@@ -9,6 +9,7 @@
   - gui
   - profiles
   - visualization
+  - nmap
   upstream:
     repository: null
     license: null
@@ -21,11 +22,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: maintenance
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: ivre-integration
   name: IVRE Nmap integration
   description: IVRE documents workflows for importing and analyzing Nmap scan results in a network inventory.
@@ -48,8 +49,8 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'

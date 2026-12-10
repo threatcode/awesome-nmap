@@ -21,11 +21,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: ivre
   name: IVRE
   description: An open-source network recon framework that can store, enrich, query, and visualize scan
@@ -49,11 +49,11 @@
     level: moderate
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: dradis
   name: Dradis Framework Community Edition
   description: Collaborative reporting and issue-tracking framework used to organize penetration test

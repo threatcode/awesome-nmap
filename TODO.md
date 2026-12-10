@@ -16,11 +16,13 @@ implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md
 - [ ] Decide whether the current NPSL is intentional for a documentation/catalog repository.
       No root `LICENSE` file exists in this checkout; resolve before tagging a release.
 - [ ] Review `LICENSE.PRESERVE.md` and add a separate content license only after legal/ownership review.
-- [ ] Check remaining `pending` catalog URLs manually and review link-check failures.
+- [x] Check remaining `pending` catalog URLs manually and review link-check failures.
+      One broken URL found and fixed (`port-scanning-techniques.html` → `man-port-scanning-techniques.html`).
 
 ## Catalog quality
 
-- [ ] Review every `pending` entry and flip `verification.status` only after checking it.
+- [x] Review every `pending` entry and flip `verification.status` only after checking it.
+      All 48 entries verified on 2026-12-11; maintenance statuses set from upstream activity.
 - [ ] Add resources only after relevance and quality review.
 - [ ] Record canonical upstream project URL, not link aggregators where possible.
 - [ ] Verify upstream license and do not infer a license from a badge or repository name.

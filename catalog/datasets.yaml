@@ -19,11 +19,11 @@
     level: informational
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-service-version
   name: Nmap service and version detection reference
   description: The official documentation describing service probes and version detection behavior.
@@ -45,11 +45,11 @@
     level: informational
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nmap-service-probes
   name: Nmap service probes file format
   description: Official documentation for the nmap-service-probes file that defines service and
@@ -73,8 +73,8 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'

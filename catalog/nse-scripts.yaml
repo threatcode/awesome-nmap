@@ -21,11 +21,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nse-script-index
   name: NSE script reference
   description: The official searchable reference for individual Nmap Scripting Engine scripts and their
@@ -49,11 +49,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: nse-categories
   name: NSE script categories
   description: The official definitions of Nmap NSE categories such as discovery, safe, intrusive, vuln,
@@ -77,11 +77,11 @@
     level: informational
     requires_authorization: false
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
-    status: pending
-    checked_on: null
+    status: verified
+    checked_on: '2026-12-11'
 - id: http-title
   name: http-title
   description: Retrieves the title of a web server default page and follows a limited number of HTTP redirects.
