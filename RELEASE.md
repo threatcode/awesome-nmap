@@ -19,9 +19,9 @@ without explicit maintainer authorization.
 
 ## Release
 
-- [ ] Create an annotated tag `vX.Y.Z` on the release commit.
-- [ ] Push the tag only with maintainer approval.
-- [ ] Create the GitHub release with notes covering: catalog additions/removals, tooling changes, schema changes (if any), and known limitations.
+- [x] Create an annotated tag `vX.Y.Z` on the release commit. (`v1.0.0` on `b478ed6`)
+- [x] Push the tag only with maintainer approval.
+- [x] Create the GitHub release with notes covering: catalog additions/removals, tooling changes, schema changes (if any), and known limitations.
 - [ ] Verify the documentation site builds and deploys (GitHub Pages) after the tag push.
 - [ ] Verify `pip install awesome-nmap-catalog` (or the chosen distribution name) installs the CLI if the package is published; otherwise document that installation is source-only.
 
