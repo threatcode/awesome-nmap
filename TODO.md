@@ -10,9 +10,9 @@ implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md
 - [x] GitHub Actions pinned to immutable commit SHAs.
 - [x] `.github/CODEOWNERS` added.
 - [x] Create the GitHub labels referenced by issue templates (`needs-review`, `bug`, `question`).
-- [ ] Enable branch protection / ruleset requiring the validation workflow and review.
-- [ ] Enable private vulnerability reporting or document an alternate private contact route.
-- [ ] Enable GitHub Pages for the MkDocs site (build from `main` / `gh-pages`).
+- [x] Enable branch protection on `main` requiring validate/build/pip-audit checks and one review.
+- [x] Enable private vulnerability reporting via GitHub.
+- [x] Enable GitHub Pages; site deploys via `.github/workflows/pages.yml`.
 - [ ] Decide whether the current NPSL is intentional for a documentation/catalog repository.
       No root `LICENSE` file exists in this checkout; resolve before tagging a release.
 - [ ] Review `LICENSE.PRESERVE.md` and add a separate content license only after legal/ownership review.
