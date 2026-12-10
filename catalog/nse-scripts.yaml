@@ -582,3 +582,1337 @@
     - external
     service: null
     protocol: tcp
+- id: http-methods
+  name: http-methods
+  description: Sends an OPTIONS request and tests individual HTTP methods to report which methods a web server
+    supports, flagging potentially risky ones.
+  url: https://nmap.org/nsedoc/scripts/http-methods.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - http-methods
+  - default
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-methods
+    upstream_categories:
+    - default
+    - safe
+    service: http
+    protocol: tcp
+- id: http-git
+  name: http-git
+  description: Checks for an exposed Git repository under the web document root and retrieves repository
+    metadata such as remotes, the last commit, and the description.
+  url: https://nmap.org/nsedoc/scripts/http-git.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - git-exposure
+  - default
+  - safe
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-git
+    upstream_categories:
+    - default
+    - safe
+    - vuln
+    service: http
+    protocol: tcp
+- id: http-sitemap-generator
+  name: http-sitemap-generator
+  description: Spiders a web server and displays its directory structure along with file counts and types per
+    folder; categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/http-sitemap-generator.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - web-spidering
+  - discovery
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-sitemap-generator
+    upstream_categories:
+    - discovery
+    - intrusive
+    service: http
+    protocol: tcp
+- id: http-apache-server-status
+  name: http-apache-server-status
+  description: Retrieves the Apache mod_status server-status page when it is exposed and parses uptime,
+    version, and recent requests.
+  url: https://nmap.org/nsedoc/scripts/http-apache-server-status.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - apache
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-apache-server-status
+    upstream_categories:
+    - discovery
+    - safe
+    service: http
+    protocol: tcp
+- id: sslv2
+  name: sslv2
+  description: Determines whether a server supports the obsolete and less secure SSLv2 protocol and which
+    ciphers it accepts.
+  url: https://nmap.org/nsedoc/scripts/sslv2.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - legacy-protocols
+  - default
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: sslv2
+    upstream_categories:
+    - default
+    - safe
+    service: ssl
+    protocol: tcp
+- id: ssl-dh-params
+  name: ssl-dh-params
+  description: Detects weak ephemeral Diffie-Hellman parameters on SSL/TLS services; categorized vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/ssl-dh-params.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - dh-params
+  - vuln
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ssl-dh-params
+    upstream_categories:
+    - vuln
+    - safe
+    service: ssl
+    protocol: tcp
+- id: ssl-heartbleed
+  name: ssl-heartbleed
+  description: Detects servers vulnerable to the OpenSSL Heartbleed bug (CVE-2014-0160).
+  url: https://nmap.org/nsedoc/scripts/ssl-heartbleed.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - heartbleed
+  - vuln
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ssl-heartbleed
+    upstream_categories:
+    - vuln
+    - safe
+    service: ssl
+    protocol: tcp
+- id: ssh-auth-methods
+  name: ssh-auth-methods
+  description: Reports the authentication methods supported by an SSH server.
+  url: https://nmap.org/nsedoc/scripts/ssh-auth-methods.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - authentication
+  - auth
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ssh-auth-methods
+    upstream_categories:
+    - auth
+    - intrusive
+    service: ssh
+    protocol: tcp
+- id: sshv1
+  name: sshv1
+  description: Checks whether an SSH server supports the obsolete and less secure SSH protocol version 1.
+  url: https://nmap.org/nsedoc/scripts/sshv1.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - legacy-protocols
+  - default
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: sshv1
+    upstream_categories:
+    - default
+    - safe
+    service: ssh
+    protocol: tcp
+- id: smb-enum-shares
+  name: smb-enum-shares
+  description: Enumerates SMB shares and retrieves details via srvsvc MSRPC functions, falling back to common
+    share names when access is denied; categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/smb-enum-shares.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - share-enumeration
+  - discovery
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: smb-enum-shares
+    upstream_categories:
+    - discovery
+    - intrusive
+    service: microsoft-ds
+    protocol: tcp
+- id: smb-enum-users
+  name: smb-enum-users
+  description: Enumerates user accounts on a remote Windows system over MSRPC for authorized account review;
+    categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/smb-enum-users.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - user-enumeration
+  - auth
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: smb-enum-users
+    upstream_categories:
+    - auth
+    - intrusive
+    service: microsoft-ds
+    protocol: tcp
+- id: smb-vuln-ms17-010
+  name: smb-vuln-ms17-010
+  description: Detects Microsoft SMBv1 servers vulnerable to remote code execution (EternalBlue,
+    CVE-2017-0144); categorized vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/smb-vuln-ms17-010.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ms17-010
+  - vuln
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: smb-vuln-ms17-010
+    upstream_categories:
+    - vuln
+    - safe
+    service: microsoft-ds
+    protocol: tcp
+- id: dns-zone-transfer
+  name: dns-zone-transfer
+  description: Attempts a DNS zone transfer (AXFR) against a nameserver; categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/dns-zone-transfer.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - zone-transfer
+  - intrusive
+  - discovery
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: dns-zone-transfer
+    upstream_categories:
+    - intrusive
+    - discovery
+    service: domain
+    protocol: tcp
+- id: dns-recursion
+  name: dns-recursion
+  description: Checks whether a DNS server permits recursive queries for third-party names.
+  url: https://nmap.org/nsedoc/scripts/dns-recursion.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - recursion
+  - default
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: dns-recursion
+    upstream_categories:
+    - default
+    - safe
+    service: domain
+    protocol: udp
+- id: broadcast-dhcp-discover
+  name: broadcast-dhcp-discover
+  description: Broadcasts a DHCP discover request and reports responding servers; uses a static MAC address by
+    default to avoid address-pool exhaustion.
+  url: https://nmap.org/nsedoc/scripts/broadcast-dhcp-discover.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - dhcp
+  - broadcast
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: broadcast-dhcp-discover
+    upstream_categories:
+    - broadcast
+    - safe
+    service: dhcp
+    protocol: udp
+- id: broadcast-netbios-master-browser
+  name: broadcast-netbios-master-browser
+  description: Discovers NetBIOS master browsers and the domains they manage via broadcast traffic.
+  url: https://nmap.org/nsedoc/scripts/broadcast-netbios-master-browser.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - netbios
+  - broadcast
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: broadcast-netbios-master-browser
+    upstream_categories:
+    - broadcast
+    - safe
+    service: netbios-ssn
+    protocol: udp
+- id: vnc-info
+  name: vnc-info
+  description: Queries a VNC server for its protocol version and supported security types.
+  url: https://nmap.org/nsedoc/scripts/vnc-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - vnc
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: vnc-info
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: vnc
+    protocol: tcp
+- id: ike-version
+  name: ike-version
+  description: Obtains vendor and device information from an IKE service using Main and Aggressive mode probes.
+  url: https://nmap.org/nsedoc/scripts/ike-version.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ipsec
+  - default
+  - discovery
+  - safe
+  - version
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ike-version
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    - version
+    service: isakmp
+    protocol: udp
+- id: ntp-monlist
+  name: ntp-monlist
+  description: Retrieves an NTP server's monitor list; categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/ntp-monlist.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - monlist
+  - discovery
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ntp-monlist
+    upstream_categories:
+    - discovery
+    - intrusive
+    service: ntp
+    protocol: udp
+- id: ntp-info
+  name: ntp-info
+  description: Queries an NTP server for the time and configuration variables.
+  url: https://nmap.org/nsedoc/scripts/ntp-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ntp
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ntp-info
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: ntp
+    protocol: udp
+- id: ftp-bounce
+  name: ftp-bounce
+  description: Checks whether an FTP server permits the PORT bounce method for proxying connections.
+  url: https://nmap.org/nsedoc/scripts/ftp-bounce.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - bounce-scan
+  - default
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ftp-bounce
+    upstream_categories:
+    - default
+    - safe
+    service: ftp
+    protocol: tcp
+- id: mysql-info
+  name: mysql-info
+  description: Connects to MySQL and reports protocol and version numbers, thread ID, status, capabilities, and
+    the password salt.
+  url: https://nmap.org/nsedoc/scripts/mysql-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - version-detection
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: mysql-info
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: mysql
+    protocol: tcp
+- id: mysql-empty-password
+  name: mysql-empty-password
+  description: Checks for MySQL accounts (root or anonymous) with empty passwords; categorized intrusive and
+    auth upstream.
+  url: https://nmap.org/nsedoc/scripts/mysql-empty-password.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - empty-password
+  - intrusive
+  - auth
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: mysql-empty-password
+    upstream_categories:
+    - intrusive
+    - auth
+    service: mysql
+    protocol: tcp
+- id: telnet-brute
+  name: telnet-brute
+  description: Performs brute-force password auditing against Telnet servers; requires explicit authorization.
+  url: https://nmap.org/nsedoc/scripts/telnet-brute.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - brute-force
+  - brute
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: telnet-brute
+    upstream_categories:
+    - brute
+    - intrusive
+    service: telnet
+    protocol: tcp
+- id: smb2-security-mode
+  name: smb2-security-mode
+  description: Reports SMBv2 message-signing configuration across supported dialects.
+  url: https://nmap.org/nsedoc/scripts/smb2-security-mode.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - signing
+  - safe
+  - discovery
+  - default
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: smb2-security-mode
+    upstream_categories:
+    - safe
+    - discovery
+    - default
+    service: microsoft-ds
+    protocol: tcp
+- id: http-passwd
+  name: http-passwd
+  description: Tests for directory traversal by attempting to retrieve /etc/passwd or boot.ini; categorized
+    intrusive and vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/http-passwd.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - directory-traversal
+  - intrusive
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-passwd
+    upstream_categories:
+    - intrusive
+    - vuln
+    service: http
+    protocol: tcp
+- id: http-csrf
+  name: http-csrf
+  description: Detects Cross-Site Request Forgery vulnerabilities in web applications; categorized intrusive,
+    exploit, and vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/http-csrf.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - csrf
+  - intrusive
+  - exploit
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-csrf
+    upstream_categories:
+    - intrusive
+    - exploit
+    - vuln
+    service: http
+    protocol: tcp
+- id: krb5-enum-users
+  name: krb5-enum-users
+  description: Discovers valid Kerberos usernames by observing KDC error responses to guessed principals.
+  url: https://nmap.org/nsedoc/scripts/krb5-enum-users.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - user-enumeration
+  - auth
+  - intrusive
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: krb5-enum-users
+    upstream_categories:
+    - auth
+    - intrusive
+    service: kerberos
+    protocol: udp
+- id: redis-info
+  name: redis-info
+  description: Retrieves version and configuration information from a Redis server.
+  url: https://nmap.org/nsedoc/scripts/redis-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - version-detection
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: redis-info
+    upstream_categories:
+    - discovery
+    - safe
+    service: redis
+    protocol: tcp
+- id: mongodb-info
+  name: mongodb-info
+  description: Retrieves build info and server status from a MongoDB instance.
+  url: https://nmap.org/nsedoc/scripts/mongodb-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - version-detection
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: mongodb-info
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: mongodb
+    protocol: tcp
+- id: sip-methods
+  name: sip-methods
+  description: Enumerates the SIP methods supported by a SIP server.
+  url: https://nmap.org/nsedoc/scripts/sip-methods.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - sip
+  - default
+  - safe
+  - discovery
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: sip-methods
+    upstream_categories:
+    - default
+    - safe
+    - discovery
+    service: sip
+    protocol: udp
+- id: ldap-search
+  name: ldap-search
+  description: Performs an LDAP search and returns the matching entries.
+  url: https://nmap.org/nsedoc/scripts/ldap-search.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - directory
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ldap-search
+    upstream_categories:
+    - discovery
+    - safe
+    service: ldap
+    protocol: tcp
+- id: ms-sql-info
+  name: ms-sql-info
+  description: Determines configuration and version information for Microsoft SQL Server instances.
+  url: https://nmap.org/nsedoc/scripts/ms-sql-info.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - version-detection
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ms-sql-info
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: ms-sql-s
+    protocol: tcp
+- id: http-vuln-cve2017-5638
+  name: http-vuln-cve2017-5638
+  description: Detects the Apache Struts Remote Code Execution vulnerability CVE-2017-5638 at a specified URL;
+    categorized vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/http-vuln-cve2017-5638.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - struts
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-vuln-cve2017-5638
+    upstream_categories:
+    - vuln
+    service: http
+    protocol: tcp
+- id: http-stored-xss
+  name: http-stored-xss
+  description: Probes for stored cross-site scripting conditions in web applications; categorized intrusive,
+    exploit, and vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/http-stored-xss.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - xss
+  - intrusive
+  - exploit
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-stored-xss
+    upstream_categories:
+    - intrusive
+    - exploit
+    - vuln
+    service: http
+    protocol: tcp
+- id: http-sql-injection
+  name: http-sql-injection
+  description: Spiders an HTTP server for URLs and form fields vulnerable to SQL injection; categorized
+    intrusive and vuln upstream.
+  url: https://nmap.org/nsedoc/scripts/http-sql-injection.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - sqli
+  - intrusive
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-sql-injection
+    upstream_categories:
+    - intrusive
+    - vuln
+    service: http
+    protocol: tcp

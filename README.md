@@ -85,20 +85,56 @@ awesome-nmap generate --check
 ### Nmap Scripting Engine (NSE)
 
 - [banner](https://nmap.org/nsedoc/scripts/banner.html) — Connects to an open TCP port and prints the service banner sent within a short timeout. (`verified`; risk: `low`).
+- [broadcast-dhcp-discover](https://nmap.org/nsedoc/scripts/broadcast-dhcp-discover.html) — Broadcasts a DHCP discover request and reports responding servers; uses a static MAC address by default to avoid address-pool exhaustion. (`verified`; risk: `low`).
+- [broadcast-netbios-master-browser](https://nmap.org/nsedoc/scripts/broadcast-netbios-master-browser.html) — Discovers NetBIOS master browsers and the domains they manage via broadcast traffic. (`verified`; risk: `low`).
+- [dns-recursion](https://nmap.org/nsedoc/scripts/dns-recursion.html) — Checks whether a DNS server permits recursive queries for third-party names. (`verified`; risk: `low`).
 - [dns-service-discovery](https://nmap.org/nsedoc/scripts/dns-service-discovery.html) — Uses DNS Service Discovery to enumerate services advertised by a host, typically on UDP port 5353. (`verified`; risk: `low`).
+- [dns-zone-transfer](https://nmap.org/nsedoc/scripts/dns-zone-transfer.html) — Attempts a DNS zone transfer (AXFR) against a nameserver; categorized intrusive upstream. (`verified`; risk: `moderate`).
 - [ftp-anon](https://nmap.org/nsedoc/scripts/ftp-anon.html) — Checks whether an FTP server permits anonymous logins and lists the root directory when it does. (`verified`; risk: `low`).
+- [ftp-bounce](https://nmap.org/nsedoc/scripts/ftp-bounce.html) — Checks whether an FTP server permits the PORT bounce method for proxying connections. (`verified`; risk: `low`).
+- [http-apache-server-status](https://nmap.org/nsedoc/scripts/http-apache-server-status.html) — Retrieves the Apache mod_status server-status page when it is exposed and parses uptime, version, and recent requests. (`verified`; risk: `low`).
+- [http-csrf](https://nmap.org/nsedoc/scripts/http-csrf.html) — Detects Cross-Site Request Forgery vulnerabilities in web applications; categorized intrusive, exploit, and vuln upstream. (`verified`; risk: `high`).
 - [http-enum](https://nmap.org/nsedoc/scripts/http-enum.html) — Enumerates directories used by popular web applications using a fingerprint database; upstream categorizes it as discovery, intrusive, and vuln. (`verified`; risk: `moderate`).
+- [http-git](https://nmap.org/nsedoc/scripts/http-git.html) — Checks for an exposed Git repository under the web document root and retrieves repository metadata such as remotes, the last commit, and the description. (`verified`; risk: `moderate`).
 - [http-headers](https://nmap.org/nsedoc/scripts/http-headers.html) — Performs a HEAD request against a web server root and displays the returned HTTP headers. (`verified`; risk: `low`).
+- [http-methods](https://nmap.org/nsedoc/scripts/http-methods.html) — Sends an OPTIONS request and tests individual HTTP methods to report which methods a web server supports, flagging potentially risky ones. (`verified`; risk: `low`).
+- [http-passwd](https://nmap.org/nsedoc/scripts/http-passwd.html) — Tests for directory traversal by attempting to retrieve /etc/passwd or boot.ini; categorized intrusive and vuln upstream. (`verified`; risk: `moderate`).
+- [http-sitemap-generator](https://nmap.org/nsedoc/scripts/http-sitemap-generator.html) — Spiders a web server and displays its directory structure along with file counts and types per folder; categorized intrusive upstream. (`verified`; risk: `moderate`).
+- [http-sql-injection](https://nmap.org/nsedoc/scripts/http-sql-injection.html) — Spiders an HTTP server for URLs and form fields vulnerable to SQL injection; categorized intrusive and vuln upstream. (`verified`; risk: `moderate`).
+- [http-stored-xss](https://nmap.org/nsedoc/scripts/http-stored-xss.html) — Probes for stored cross-site scripting conditions in web applications; categorized intrusive, exploit, and vuln upstream. (`verified`; risk: `high`).
 - [http-title](https://nmap.org/nsedoc/scripts/http-title.html) — Retrieves the title of a web server default page and follows a limited number of HTTP redirects. (`verified`; risk: `low`).
+- [http-vuln-cve2017-5638](https://nmap.org/nsedoc/scripts/http-vuln-cve2017-5638.html) — Detects the Apache Struts Remote Code Execution vulnerability CVE-2017-5638 at a specified URL; categorized vuln upstream. (`verified`; risk: `moderate`).
+- [ike-version](https://nmap.org/nsedoc/scripts/ike-version.html) — Obtains vendor and device information from an IKE service using Main and Aggressive mode probes. (`verified`; risk: `low`).
+- [krb5-enum-users](https://nmap.org/nsedoc/scripts/krb5-enum-users.html) — Discovers valid Kerberos usernames by observing KDC error responses to guessed principals. (`verified`; risk: `moderate`).
+- [ldap-search](https://nmap.org/nsedoc/scripts/ldap-search.html) — Performs an LDAP search and returns the matching entries. (`verified`; risk: `low`).
+- [mongodb-info](https://nmap.org/nsedoc/scripts/mongodb-info.html) — Retrieves build info and server status from a MongoDB instance. (`verified`; risk: `low`).
+- [ms-sql-info](https://nmap.org/nsedoc/scripts/ms-sql-info.html) — Determines configuration and version information for Microsoft SQL Server instances. (`verified`; risk: `low`).
+- [mysql-empty-password](https://nmap.org/nsedoc/scripts/mysql-empty-password.html) — Checks for MySQL accounts (root or anonymous) with empty passwords; categorized intrusive and auth upstream. (`verified`; risk: `moderate`).
+- [mysql-info](https://nmap.org/nsedoc/scripts/mysql-info.html) — Connects to MySQL and reports protocol and version numbers, thread ID, status, capabilities, and the password salt. (`verified`; risk: `low`).
 - [NSE documentation](https://nmap.org/book/nse.html) — The official guide to the Nmap Scripting Engine, script execution, script arguments, and development. (`verified`; risk: `informational`).
 - [NSE script categories](https://nmap.org/nsedoc/categories/) — The official definitions of Nmap NSE categories such as discovery, safe, intrusive, vuln, and default. (`verified`; risk: `informational`).
 - [NSE script reference](https://nmap.org/nsedoc/) — The official searchable reference for individual Nmap Scripting Engine scripts and their metadata. (`verified`; risk: `informational`).
+- [ntp-info](https://nmap.org/nsedoc/scripts/ntp-info.html) — Queries an NTP server for the time and configuration variables. (`verified`; risk: `low`).
+- [ntp-monlist](https://nmap.org/nsedoc/scripts/ntp-monlist.html) — Retrieves an NTP server's monitor list; categorized intrusive upstream. (`verified`; risk: `moderate`).
+- [redis-info](https://nmap.org/nsedoc/scripts/redis-info.html) — Retrieves version and configuration information from a Redis server. (`verified`; risk: `low`).
+- [sip-methods](https://nmap.org/nsedoc/scripts/sip-methods.html) — Enumerates the SIP methods supported by a SIP server. (`verified`; risk: `low`).
+- [smb-enum-shares](https://nmap.org/nsedoc/scripts/smb-enum-shares.html) — Enumerates SMB shares and retrieves details via srvsvc MSRPC functions, falling back to common share names when access is denied; categorized intrusive upstream. (`verified`; risk: `moderate`).
+- [smb-enum-users](https://nmap.org/nsedoc/scripts/smb-enum-users.html) — Enumerates user accounts on a remote Windows system over MSRPC for authorized account review; categorized intrusive upstream. (`verified`; risk: `moderate`).
 - [smb-os-discovery](https://nmap.org/nsedoc/scripts/smb-os-discovery.html) — Attempts to determine operating system, computer name, domain, workgroup, and system time over SMB. (`verified`; risk: `low`).
+- [smb-vuln-ms17-010](https://nmap.org/nsedoc/scripts/smb-vuln-ms17-010.html) — Detects Microsoft SMBv1 servers vulnerable to remote code execution (EternalBlue, CVE-2017-0144); categorized vuln upstream. (`verified`; risk: `moderate`).
+- [smb2-security-mode](https://nmap.org/nsedoc/scripts/smb2-security-mode.html) — Reports SMBv2 message-signing configuration across supported dialects. (`verified`; risk: `low`).
 - [snmp-sysdescr](https://nmap.org/nsedoc/scripts/snmp-sysdescr.html) — Queries an SNMP service for system description and uptime information. (`verified`; risk: `low`).
+- [ssh-auth-methods](https://nmap.org/nsedoc/scripts/ssh-auth-methods.html) — Reports the authentication methods supported by an SSH server. (`verified`; risk: `moderate`).
 - [ssh-hostkey](https://nmap.org/nsedoc/scripts/ssh-hostkey.html) — Retrieves SSH host-key fingerprints and related public-key information from an SSH service. (`verified`; risk: `low`).
 - [ssh2-enum-algos](https://nmap.org/nsedoc/scripts/ssh2-enum-algos.html) — Reports the key-exchange, host-key, encryption, MAC, and compression algorithms offered by an SSH2 server. (`verified`; risk: `low`).
+- [sshv1](https://nmap.org/nsedoc/scripts/sshv1.html) — Checks whether an SSH server supports the obsolete and less secure SSH protocol version 1. (`verified`; risk: `low`).
 - [ssl-cert](https://nmap.org/nsedoc/scripts/ssl-cert.html) — Retrieves certificate metadata from an SSL/TLS service for authorized inventory and review. (`verified`; risk: `low`).
+- [ssl-dh-params](https://nmap.org/nsedoc/scripts/ssl-dh-params.html) — Detects weak ephemeral Diffie-Hellman parameters on SSL/TLS services; categorized vuln upstream. (`verified`; risk: `moderate`).
 - [ssl-enum-ciphers](https://nmap.org/nsedoc/scripts/ssl-enum-ciphers.html) — Initiates repeated TLS connections to enumerate accepted cipher suites and compressors; it is noisy and categorized intrusive upstream. (`verified`; risk: `moderate`).
+- [ssl-heartbleed](https://nmap.org/nsedoc/scripts/ssl-heartbleed.html) — Detects servers vulnerable to the OpenSSL Heartbleed bug (CVE-2014-0160). (`verified`; risk: `moderate`).
+- [sslv2](https://nmap.org/nsedoc/scripts/sslv2.html) — Determines whether a server supports the obsolete and less secure SSLv2 protocol and which ciphers it accepts. (`verified`; risk: `low`).
+- [telnet-brute](https://nmap.org/nsedoc/scripts/telnet-brute.html) — Performs brute-force password auditing against Telnet servers; requires explicit authorization. (`verified`; risk: `moderate`).
+- [vnc-info](https://nmap.org/nsedoc/scripts/vnc-info.html) — Queries a VNC server for its protocol version and supported security types. (`verified`; risk: `low`).
 - [vulners](https://nmap.org/nsedoc/scripts/vulners.html) — Queries the vulners.com API for known vulnerabilities matching software versions detected during a scan; sends version data to a third-party service. (`verified`; risk: `moderate`).
 
 ### Official resources

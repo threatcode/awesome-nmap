@@ -14,6 +14,20 @@ All notable changes to this project are documented here. This project follows a 
   ssh2-enum-algos, ssl-enum-ciphers, http-headers, http-enum, snmp-sysdescr,
   smb-os-discovery, dns-service-discovery, vulners) with upstream category
   metadata checked against NSEDoc on 2026-12-11.
+- `http-lfi` was evaluated for inclusion but has no NSEDoc page (404) and was
+  excluded; `http-robots.txt` was excluded because its dotted script name does
+  not fit the catalog ID pattern.
+- Thirty-six additional NSE script references verified against NSEDoc on
+  2026-12-11 (http-methods, http-git, http-sitemap-generator,
+  http-apache-server-status, sslv2, ssl-dh-params, ssl-heartbleed,
+  ssh-auth-methods, sshv1, smb-enum-shares, smb-enum-users, smb-vuln-ms17-010,
+  dns-zone-transfer, dns-recursion, broadcast-dhcp-discover,
+  broadcast-netbios-master-browser, vnc-info, ike-version, ntp-monlist,
+  ntp-info, ftp-bounce, mysql-info, mysql-empty-password, telnet-brute,
+  smb2-security-mode, http-passwd, http-csrf, krb5-enum-users, redis-info,
+  mongodb-info, sip-methods, ldap-search, ms-sql-info,
+  http-vuln-cve2017-5638, http-stored-xss, http-sql-injection) with upstream
+  categories, service, protocol, and risk level recorded.
 - New verified catalog entries: ZMap, Nuclei, sslscan, testssl.sh, xmltodict,
   defusedxml, Dradis CE, Faraday, the Nmap service-probes file-format reference,
   TryHackMe, and Hack The Box.
