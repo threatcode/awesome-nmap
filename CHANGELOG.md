@@ -55,6 +55,11 @@ All notable changes to this project are documented here. This project follows a 
   category pages and per-resource detail pages built from the same YAML.
 - `docs/cli.md` CLI reference, `examples/xml/scan-sample.xml`, and
   `examples/reports/inventory.json`.
+- Added a root `LICENSE` file under the MIT License covering project code,
+  documentation, and catalog data; third-party resources remain under their
+  own upstream licenses. `LICENSE.PRESERVE.md` was rewritten as contributor
+  guidance for upstream content, and `APPLYING.md`, `README.md`, `PLAN.md`,
+  `TODO.md`, and `RELEASE.md` updated to reflect the decision.
 - GitHub Actions pinned to commit SHAs, a pip-audit dependency workflow, and
   `.github/CODEOWNERS`.
 
@@ -72,4 +77,5 @@ All notable changes to this project are documented here. This project follows a 
 ### Notes
 - Catalog entries verified as of 2026-12-11; upstream licenses remain `null`
   where verification was not possible (e.g. proprietary training platforms).
-- The existing root NPSL license must be preserved when applying this scaffold.
+- The project license is MIT; it does not relicense or imply compatibility
+  with any linked third-party resource.

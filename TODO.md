@@ -13,9 +13,10 @@ implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md
 - [x] Enable branch protection on `main` requiring validate/build/pip-audit checks and one review.
 - [x] Enable private vulnerability reporting via GitHub.
 - [x] Enable GitHub Pages; site deploys via `.github/workflows/pages.yml`.
-- [ ] Decide whether the current NPSL is intentional for a documentation/catalog repository.
-      No root `LICENSE` file exists in this checkout; resolve before tagging a release.
-- [ ] Review `LICENSE.PRESERVE.md` and add a separate content license only after legal/ownership review.
+- [x] Decide whether the current NPSL is intentional for a documentation/catalog repository.
+      Resolved: MIT `LICENSE` added for project code, docs, and catalog data.
+      Third-party/upstream licenses remain governed by their own terms;
+      `LICENSE.PRESERVE.md` guidance still applies to linked content.
 - [x] Check remaining `pending` catalog URLs manually and review link-check failures.
       One broken URL found and fixed (`port-scanning-techniques.html` → `man-port-scanning-techniques.html`).
 

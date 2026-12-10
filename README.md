@@ -252,4 +252,4 @@ Suggestions and pull requests are welcome. Submit one resource per catalog entry
 
 ## License and third-party rights
 
-The source repository currently carries an existing **Nmap Public Source License (NPSL) 0.95** file. This scaffold intentionally does not replace or reproduce that license. Preserve the original root `LICENSE` file when applying these changes. The NPSL applies only as defined by its terms; it should not be assumed to relicense third-party resources linked from this catalog. See [LICENSE.PRESERVE.md](LICENSE.PRESERVE.md) before publishing or changing licensing.
+The project code, documentation, and catalog data are licensed under the [MIT License](LICENSE). Third-party resources listed in the catalog remain under their own upstream licenses; linking to a resource does not grant permission to redistribute it. Recorded `upstream.license` values reflect what was verified for each project and should not be assumed to be license-compatible. See [LICENSE.PRESERVE.md](LICENSE.PRESERVE.md) for guidance on handling upstream content.

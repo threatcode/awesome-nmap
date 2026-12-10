@@ -29,7 +29,7 @@ Awesome Nmap is a GitHub-first, community-maintained knowledge catalog for Nmap.
 5. **Verification is distinct from maintenance.** `verification.status` describes whether a maintainer checked a reference; `maintenance.status` describes upstream project activity.
 6. **Risk metadata is explicit.** Operational risk and authorization requirements are documented separately from upstream NSE category tags.
 7. **No scan engine.** The CLI manages catalog information only.
-8. **License provenance is preserved.** The existing root NPSL license must not be silently replaced; linked projects retain their own licenses.
+8. **License provenance is preserved.** The project uses MIT for its own code, docs, and catalog data; linked projects retain their own licenses and recorded upstream licenses are not assumed compatible.
 
 ## Phases and exit criteria
 

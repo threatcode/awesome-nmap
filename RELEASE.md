@@ -14,7 +14,7 @@ without explicit maintainer authorization.
 - [ ] `pyproject.toml` version matches the intended release.
 - [ ] All catalog entries intended for release are reviewed; `pending` entries are acceptable but must not be described as verified.
 - [ ] No secrets, credentials, real target inventories, or private scan output exist anywhere in the repository.
-- [ ] License situation is resolved: either the intended license file is present or `LICENSE.PRESERVE.md` guidance is followed and the gap is documented in the release notes.
+- [x] License situation is resolved: MIT `LICENSE` covers project code, documentation, and catalog data; upstream licenses are recorded per entry and `LICENSE.PRESERVE.md` guidance is followed.
 - [ ] CI workflows are green on the release commit, including the scheduled link-check report reviewed by a maintainer.
 
 ## Release
