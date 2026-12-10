@@ -1,0 +1,52 @@
+- id: nmap-os-fingerprints
+  name: Nmap OS detection reference
+  description: The official documentation describing Nmap operating-system detection and fingerprint interpretation.
+  url: https://nmap.org/book/osdetect.html
+  category: datasets
+  type: documentation
+  tags:
+  - fingerprinting
+  - os-detection
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-service-version
+  name: Nmap service and version detection reference
+  description: The official documentation describing service probes and version detection behavior.
+  url: https://nmap.org/book/vscan.html
+  category: datasets
+  type: documentation
+  tags:
+  - service-detection
+  - fingerprinting
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

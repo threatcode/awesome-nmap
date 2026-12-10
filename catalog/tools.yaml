@@ -1,0 +1,120 @@
+- id: nmap-tool
+  name: Nmap
+  description: A network discovery and security auditing utility used for host discovery and service inventory.
+  url: https://nmap.org/download.html
+  category: tools
+  type: tool
+  tags:
+  - scanner
+  - network-discovery
+  - port-scanning
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    - bsd
+    languages: []
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: rustscan
+  name: RustScan
+  description: A fast port scanner designed to identify open ports and hand results to Nmap for service
+    enumeration.
+  url: https://github.com/bee-san/RustScan
+  category: tools
+  type: tool
+  tags:
+  - port-scanning
+  - rust
+  - nmap-integration
+  upstream:
+    repository: https://github.com/bee-san/RustScan
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - rust
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: naabu
+  name: Naabu
+  description: A port scanning tool from ProjectDiscovery that can be used in an authorized asset-discovery
+    workflow.
+  url: https://github.com/projectdiscovery/naabu
+  category: tools
+  type: tool
+  tags:
+  - port-scanning
+  - projectdiscovery
+  upstream:
+    repository: https://github.com/projectdiscovery/naabu
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: masscan
+  name: Masscan
+  description: A high-speed port scanner; use only with carefully scoped authorization and rate controls.
+  url: https://github.com/robertdavidgraham/masscan
+  category: tools
+  type: tool
+  tags:
+  - port-scanning
+  - high-speed
+  upstream:
+    repository: https://github.com/robertdavidgraham/masscan
+    license: AGPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

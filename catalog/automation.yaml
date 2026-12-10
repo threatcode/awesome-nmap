@@ -1,0 +1,55 @@
+- id: nmap-xml-output
+  name: Nmap XML document type definition
+  description: The upstream Nmap XML DTD that describes the structure of machine-readable Nmap output.
+  url: https://svn.nmap.org/nmap/docs/nmap.dtd
+  category: automation
+  type: standard
+  tags:
+  - xml
+  - dtd
+  - output-schema
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-nse
+  name: Nmap Scripting Engine
+  description: Nmap extension framework for running scripts that gather information and perform network
+    checks.
+  url: https://nmap.org/book/nse-usage.html
+  category: automation
+  type: documentation
+  tags:
+  - nse
+  - automation
+  - lua
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

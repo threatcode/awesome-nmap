@@ -1,0 +1,56 @@
+name: Resource submission
+description: Suggest a tool, guide, library, integration, or other Nmap resource.
+title: "[Resource]: "
+labels: ["needs-review"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: Project or resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      placeholder: https://example.org/project
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Proposed category
+      options:
+        - official
+        - nse
+        - tools
+        - libraries
+        - automation
+        - reporting
+        - integrations
+        - datasets
+        - learning
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why should it be included?
+      description: Explain its direct relevance and what makes it useful.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Risk and authorization considerations
+      description: Note whether it performs network activity and any important safety concerns.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Upstream license
+      description: Provide a source URL or write not checked / not stated.
+    validations:
+      required: false

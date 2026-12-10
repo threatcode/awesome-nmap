@@ -1,0 +1,80 @@
+- id: nmap-manual
+  name: Nmap reference guide
+  description: The official Nmap reference guide describing command-line options, scan techniques, and
+    output.
+  url: https://nmap.org/book/man.html
+  category: learning
+  type: documentation
+  tags:
+  - manual
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-nsedoc
+  name: NSEDoc
+  description: The official NSE script documentation index with script details, categories, and arguments.
+  url: https://nmap.org/book/port-scanning-techniques.html
+  category: learning
+  type: documentation
+  tags:
+  - nse
+  - learning
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: awesome-manifesto
+  name: Awesome manifesto
+  description: The curation principles for high-quality Awesome lists, including relevance, descriptions,
+    and licensing.
+  url: https://github.com/sindresorhus/awesome/blob/main/awesome.md
+  category: learning
+  type: guide
+  tags:
+  - curation
+  - contributing
+  upstream:
+    repository: https://github.com/sindresorhus/awesome/blob/main/awesome.md
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

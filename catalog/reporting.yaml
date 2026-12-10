@@ -1,0 +1,56 @@
+- id: nmap-xml-reference
+  name: Nmap XML output reference
+  description: The official explanation of Nmap output formats, including XML as a machine-readable integration
+    format.
+  url: https://nmap.org/book/man-output.html
+  category: reporting
+  type: documentation
+  tags:
+  - xml
+  - reporting
+  - parsing
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: ivre
+  name: IVRE
+  description: An open-source network recon framework that can store, enrich, query, and visualize scan
+    results.
+  url: https://github.com/ivre/ivre
+  category: reporting
+  type: framework
+  tags:
+  - inventory
+  - visualization
+  - network-recon
+  upstream:
+    repository: https://github.com/ivre/ivre
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

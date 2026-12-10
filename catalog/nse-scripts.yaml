@@ -1,0 +1,176 @@
+- id: nse-documentation
+  name: NSE documentation
+  description: The official guide to the Nmap Scripting Engine, script execution, script arguments, and
+    development.
+  url: https://nmap.org/book/nse.html
+  category: nse
+  type: documentation
+  tags:
+  - nse
+  - lua
+  - scripting
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nse-script-index
+  name: NSE script reference
+  description: The official searchable reference for individual Nmap Scripting Engine scripts and their
+    metadata.
+  url: https://nmap.org/nsedoc/
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - script-reference
+  - index
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nse-categories
+  name: NSE script categories
+  description: The official definitions of Nmap NSE categories such as discovery, safe, intrusive, vuln,
+    and default.
+  url: https://nmap.org/nsedoc/categories/
+  category: nse
+  type: documentation
+  tags:
+  - nse
+  - categories
+  - risk
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: http-title
+  name: http-title
+  description: Retrieves the title of a web server default page and follows a limited number of HTTP redirects.
+  url: https://nmap.org/nsedoc/scripts/http-title.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - http
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ssl-cert
+  name: ssl-cert
+  description: Retrieves certificate metadata from an SSL/TLS service for authorized inventory and review.
+  url: https://nmap.org/nsedoc/scripts/ssl-cert.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - tls
+  - certificates
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ssh-hostkey
+  name: ssh-hostkey
+  description: Retrieves SSH host-key fingerprints and related public-key information from an SSH service.
+  url: https://nmap.org/nsedoc/scripts/ssh-hostkey.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ssh
+  - host-key
+  - default
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

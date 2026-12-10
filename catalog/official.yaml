@@ -1,0 +1,109 @@
+- id: nmap-official
+  name: Nmap official website
+  description: The official home of Nmap, including downloads, documentation, news, and project information.
+  url: https://nmap.org/
+  category: official
+  type: documentation
+  tags:
+  - official
+  - downloads
+  - project
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-documentation
+  name: Nmap documentation
+  description: The official documentation index for Nmap installation, usage, reference material, and
+    related topics.
+  url: https://nmap.org/docs.html
+  category: official
+  type: documentation
+  tags:
+  - manual
+  - reference
+  - documentation
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-book
+  name: Nmap Network Scanning book
+  description: The official online book covering Nmap discovery, port scanning, service detection, and
+    output.
+  url: https://nmap.org/book/
+  category: official
+  type: book
+  tags:
+  - book
+  - learning
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
+- id: nmap-source
+  name: Nmap source repository
+  description: The upstream source repository for Nmap and its maintained project files.
+  url: https://github.com/nmap/nmap
+  category: official
+  type: collection
+  tags:
+  - source-code
+  - upstream
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null
