@@ -24,6 +24,20 @@ The YAML files in this directory are the canonical data source. Each list item i
 
 A URL being reachable does not make an entry trusted. `maintenance.status` is independent and uses `active`, `maintenance`, `archived`, or `unknown`.
 
+## NSE script metadata
+
+Entries with `type: script-reference` in the `nse` category must include an `nse` block:
+
+```yaml
+nse:
+  script_name: http-title            # must equal the entry id
+  upstream_categories: [default, discovery, safe]  # official NSEDoc categories
+  service: http                      # optional nmap service name or null
+  protocol: tcp                      # optional tcp or udp
+```
+
+`upstream_categories` records the categories published by NSEDoc. These are upstream script classifications and are deliberately kept separate from this project's `risk.level`/`requires_authorization` fields: a script in the `safe` category can still require authorization, and `default` membership does not imply harmlessness. Do not add an `nse` block to non-NSE entries.
+
 ## Risk metadata
 
 `risk.level` describes the potential operational impact of using a resource, not the risk of visiting its website. `requires_authorization` must be true for scanning, probing, enumeration, or other network activity. High-impact categories must require authorization by schema rule.

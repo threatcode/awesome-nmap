@@ -54,3 +54,62 @@
   verification:
     status: pending
     checked_on: null
+- id: xmltodict
+  name: xmltodict
+  description: Python library that converts XML documents to dictionaries and back; a lightweight
+    option for simple Nmap XML processing.
+  url: https://github.com/martinblech/xmltodict
+  category: libraries
+  type: library
+  tags:
+  - python
+  - xml
+  - parser
+  upstream:
+    repository: https://github.com/martinblech/xmltodict
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: defusedxml
+  name: defusedxml
+  description: Python XML parsing helpers that restrict entity expansion and other attacks when
+    processing untrusted XML such as scan output.
+  url: https://github.com/tiran/defusedxml
+  category: libraries
+  type: library
+  tags:
+  - python
+  - xml
+  - parser
+  - hardening
+  upstream:
+    repository: https://github.com/tiran/defusedxml
+    license: PSF-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: maintenance
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

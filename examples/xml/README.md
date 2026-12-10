@@ -25,3 +25,12 @@ Nmap's XML format is documented in the [Nmap Output chapter](https://nmap.org/bo
 ```
 
 Do not treat the sample as a full schema fixture or use its synthetic values as real evidence.
+
+## `scan-sample.xml`
+
+A richer synthetic fixture covering multiple hosts, IPv4 and IPv6 addresses,
+TCP and UDP ports, open/closed/filtered states, service metadata, CPE data,
+NSE script output, and a down host. It is used by the parser tests in
+`tests/test_nmapxml.py` and parsed into
+[`../reports/inventory.json`](../reports/inventory.json) by
+`awesome_nmap.nmapxml`. All addresses are documentation ranges.

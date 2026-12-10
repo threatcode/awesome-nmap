@@ -41,19 +41,25 @@ python -m pip install -e '.[dev]'
 make check
 ```
 
-Available commands:
+Available commands (the package also installs an `anmap` alias):
 
 ```bash
+awesome-nmap version
 awesome-nmap validate
 awesome-nmap generate
 awesome-nmap generate --check
 awesome-nmap list
-awesome-nmap list nse
+awesome-nmap list nse --json
 awesome-nmap search xml
 awesome-nmap show nmap-official
 awesome-nmap export --format json --output catalog.json
+awesome-nmap export --format yaml
+awesome-nmap duplicates
+awesome-nmap audit metadata
 awesome-nmap check-links --only-verified --timeout 12
 ```
+
+Equivalent file-based wrappers exist under `scripts/` (for example `python scripts/validate_catalog.py`).
 
 The link checker contacts external sites. It is not part of the default local validation suite. No command in this project executes Nmap or an NSE script.
 

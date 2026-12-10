@@ -205,6 +205,60 @@
           "format": "date"
         }
       }
+    },
+    "nse": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "script_name",
+        "upstream_categories"
+      ],
+      "properties": {
+        "script_name": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,60}$"
+        },
+        "upstream_categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "auth",
+              "broadcast",
+              "brute",
+              "default",
+              "discovery",
+              "dos",
+              "exploit",
+              "external",
+              "fuzzer",
+              "info",
+              "intrusive",
+              "malware",
+              "safe",
+              "version",
+              "vuln"
+            ]
+          }
+        },
+        "service": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 40
+        },
+        "protocol": {
+          "enum": [
+            "tcp",
+            "udp"
+          ]
+        }
+      }
     }
   },
   "allOf": [

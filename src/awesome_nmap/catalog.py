@@ -74,6 +74,21 @@ def _validate_semantics(entry: dict[str, Any], location: str) -> list[str]:
             date.fromisoformat(maintenance["last_verified"])
         except (TypeError, ValueError):
             errors.append(f"{location}: maintenance.last_verified must be YYYY-MM-DD or null")
+    nse = entry.get("nse")
+    is_script_reference = entry.get("type") == "script-reference"
+    if is_script_reference and entry.get("category") == "nse" and not isinstance(nse, dict):
+        errors.append(f"{location}: NSE script references require an nse metadata block")
+    if isinstance(nse, dict):
+        if entry.get("category") != "nse":
+            errors.append(f"{location}: nse metadata is only allowed for category 'nse'")
+        if is_script_reference:
+            script_name = nse.get("script_name")
+            if isinstance(script_name, str) and script_name != entry.get("id"):
+                errors.append(
+                    f"{location}: nse.script_name '{script_name}' must match entry id '{entry.get('id')}'"
+                )
+    elif nse is not None:
+        errors.append(f"{location}: nse must be a mapping or null")
     return errors
 
 

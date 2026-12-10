@@ -31,6 +31,7 @@ Maintain a curated Nmap knowledge catalog. Do not turn this repository into a sc
 - Avoid network access in unit tests.
 - Use stable, descriptive IDs and deterministic sorting.
 - Report actionable validation errors with file paths and entry IDs.
+- `docs/catalog/` pages are generated at MkDocs build time by `hooks.py`/`awesome_nmap.docsgen`; they are gitignored and must never be edited by hand.
 
 ## Security and privacy
 

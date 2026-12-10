@@ -4,6 +4,8 @@ site_url: https://threatcode.github.io/awesome-nmap/
 repo_url: https://github.com/threatcode/awesome-nmap
 repo_name: threatcode/awesome-nmap
 edit_uri: edit/main/docs/
+hooks:
+  - hooks.py
 theme:
   name: material
   features:
@@ -13,6 +15,7 @@ theme:
     - content.code.copy
 nav:
   - Home: index.md
+  - CLI reference: cli.md
   - Getting started: getting-started.md
   - Fundamentals: fundamentals.md
   - NSE guide: nse-guide.md

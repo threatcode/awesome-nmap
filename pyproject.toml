@@ -30,7 +30,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "pytest>=8.0,<9",
+  "pytest>=9.0.3,<10",
   "pytest-cov>=5.0,<7",
   "ruff>=0.5,<1",
 ]
@@ -40,6 +40,7 @@ docs = [
 
 [project.scripts]
 awesome-nmap = "awesome_nmap.cli:main"
+anmap = "awesome_nmap.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

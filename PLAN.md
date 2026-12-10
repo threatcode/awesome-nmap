@@ -46,56 +46,74 @@ Awesome Nmap is a GitHub-first, community-maintained knowledge catalog for Nmap.
 - [x] Add starter ecosystem links marked pending verification.
 - Exit: entries have stable categories and canonical links.
 
-### Phase 2 — Catalog and schema
-- [x] Create YAML catalog files.
-- [x] Define JSON Schema.
-- [x] Define stable IDs, license, risk, verification, and maintenance fields.
-- [x] Add duplicate and metadata validation.
-- Exit: every catalog record validates locally.
+### Phase 2 — NSE catalog
+- [x] Add optional `nse` metadata block to the catalog schema (script name, official upstream categories, service, protocol).
+- [x] Record verified NSEDoc categories for 13 script references.
+- [x] Keep upstream NSE categories separate from project risk/authorization fields.
+- [x] Enforce `nse` block requirements for `script-reference` entries in validation.
+- Exit: every NSE script reference carries upstream category metadata.
 
-### Phase 3 — README generator
+### Phase 3 — Catalog population
+- [x] Expand catalog to 48 entries across 9 categories.
+- [x] Add verified tools (ZMap, Nuclei, sslscan, testssl.sh), libraries (xmltodict, defusedxml), reporting frameworks (Dradis CE, Faraday), a dataset reference, and learning platforms.
+- [x] Verify GitHub-hosted entries against the GitHub API (existence, license, activity) on 2026-12-11.
+- [x] Keep unverified entries `pending`; do not invent resources to fill quotas.
+- Exit: entries have stable categories, canonical links, and honest verification states.
+
+### Phase 4 — Catalog automation
+- [x] Schema + semantic validation (`awesome-nmap validate`).
+- [x] Deterministic README generation with `--check` (`awesome-nmap generate`).
+- [x] Duplicate detection across IDs, normalized URLs, repositories, and names (`awesome-nmap duplicates`).
+- [x] External link checking with retries, timeouts, concurrency, and JSON reports (`awesome-nmap check-links`).
+- [x] Metadata audit reports (`awesome-nmap audit metadata`).
+- [x] Offline Nmap XML parsing (`awesome_nmap.nmapxml`) with fixtures and tests.
+- Exit: catalog maintenance is deterministic, offline-first, and network checks are advisory.
+
+### Phase 5 — CLI
+- [x] Catalog CLI (`awesome-nmap`, alias `anmap`) with list/search/show/validate/generate/export/duplicates/audit/check-links/version.
+- [x] JSON output for list/search/audit/duplicates; YAML export.
+- [x] `scripts/` wrapper entry points.
+- [ ] Publish package only after package-name, release, provenance, and supply-chain review.
+- Exit: CLI remains a catalog tool and never invokes Nmap.
+
+### Phase 6 — README generator
 - [x] Generate category sections from YAML.
 - [x] Sort entries deterministically.
 - [x] Preserve static README content outside generated markers.
 - [x] Add `--check` mode.
 - Exit: unchanged inputs generate byte-identical README content.
 
-### Phase 4 — Starter content
-- [x] Populate official references and selected ecosystem candidates.
-- [x] Mark unreviewed entries pending.
-- [x] Include provenance and risk/authorization metadata.
-- Exit: no placeholder or fabricated verification claims remain.
-
-### Phase 5 — CI and tests
-- [x] Add unit tests for catalog loading, validation, generation, and CLI.
-- [x] Add GitHub Actions validation workflow.
-- [x] Add scheduled link checking workflow.
-- [x] Add dependency automation configuration.
+### Phase 7 — CI and tests
+- [x] Add unit tests for catalog loading, validation, generation, CLI, duplicates, audit, docsgen, and XML parsing.
+- [x] Add GitHub Actions validation workflow with actions pinned to commit SHAs.
+- [x] Add scheduled link checking workflow and a pip-audit dependency workflow.
+- [x] Add dependency automation configuration (Dependabot) and CODEOWNERS.
 - Exit: CI checks data and generated output without running scans.
 
-### Phase 6 — Knowledge documentation
+### Phase 8 — Knowledge documentation
 - [x] Write fundamentals, NSE, output, safety, and workflow guides.
 - [x] Add illustrative XML and local-only examples.
 - [ ] Review all examples with a maintainer and test only in a controlled lab.
 - Exit: guides explain methodology and safety without implying authorization can be assumed.
 
-### Phase 7 — Documentation website
-- [ ] Decide whether a website is needed based on catalog size and contributor demand.
-- [ ] If approved, build a static site from Markdown and catalog data.
-- [ ] Reuse the same YAML source; do not fork content into a second database.
-- [ ] Add search, category filters, and resource detail pages.
-- Exit: website output is reproducible from the repository.
+### Phase 9 — Documentation website
+- [x] Build a MkDocs Material site reusing the same YAML source (no forked content).
+- [x] Generate category pages and per-resource detail pages at build time via `hooks.py`/`awesome_nmap.docsgen`.
+- [x] Search via the built-in MkDocs search plugin; category navigation in the generated nav.
+- [ ] Enable GitHub Pages deployment in repository settings (requires maintainer action).
+- Exit: `mkdocs build --strict` reproduces the site from the repository.
 
-### Phase 8 — CLI distribution
-- [x] Add local catalog CLI in the repository.
+### Phase 10 — CLI distribution
+- [x] Add local catalog CLI in the repository (`awesome-nmap`/`anmap` entry points).
+- [x] Export contract: deterministic JSON and YAML via `awesome-nmap export`.
 - [ ] Publish package only after package-name, release, provenance, and supply-chain review.
-- [ ] Add versioned JSON export contract.
 - Exit: CLI remains a catalog tool and never invokes Nmap.
 
-### Phase 9 — Community operations
+### Phase 11 — Community operations
+- [x] Add `.github/CODEOWNERS`.
 - [ ] Assign category maintainers.
 - [ ] Review stale and unreachable items monthly.
-- [ ] Publish release notes and a changelog.
+- [ ] Publish release notes and a changelog (`RELEASE.md` checklist added).
 - [ ] Establish a transparent deprecation/removal policy.
 - Exit: catalog health can be maintained by multiple contributors.
 

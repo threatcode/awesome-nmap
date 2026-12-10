@@ -118,3 +118,123 @@
   verification:
     status: pending
     checked_on: null
+- id: zmap
+  name: ZMap
+  description: A fast single-packet network scanner designed for large-scale surveys; use only within
+    an explicitly authorized scope.
+  url: https://github.com/zmap/zmap
+  category: tools
+  type: tool
+  tags:
+  - port-scanning
+  - internet-scale
+  upstream:
+    repository: https://github.com/zmap/zmap
+    license: Apache-2.0
+  metadata:
+    platforms:
+    - linux
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nuclei
+  name: Nuclei
+  description: Template-based vulnerability scanner from ProjectDiscovery for authorized security
+    assessments.
+  url: https://github.com/projectdiscovery/nuclei
+  category: tools
+  type: tool
+  tags:
+  - vulnerability-scanner
+  - templates
+  - projectdiscovery
+  upstream:
+    repository: https://github.com/projectdiscovery/nuclei
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages:
+    - go
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: sslscan
+  name: sslscan
+  description: Command-line tool that probes SSL/TLS services and reports supported protocols and cipher
+    suites.
+  url: https://github.com/rbsec/sslscan
+  category: tools
+  type: tool
+  tags:
+  - tls
+  - ssl
+  - cipher-enumeration
+  upstream:
+    repository: https://github.com/rbsec/sslscan
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: testssl
+  name: testssl.sh
+  description: Bash-based TLS/SSL testing tool that checks service configuration, certificates, and
+    known vulnerabilities.
+  url: https://github.com/drwetter/testssl.sh
+  category: tools
+  type: tool
+  tags:
+  - tls
+  - ssl
+  - configuration-audit
+  - bash
+  upstream:
+    repository: https://github.com/drwetter/testssl.sh
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - shell
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

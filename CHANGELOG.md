@@ -8,7 +8,34 @@ All notable changes to this project are documented here. This project follows a 
 - Initial structured catalog and schema.
 - Python catalog CLI, validation, README generation, and optional link checker.
 - Documentation, authorized-use examples, tests, and GitHub Actions workflows.
+- Optional `nse` metadata block in the catalog schema recording official NSEDoc
+  upstream categories, service, and protocol for script references.
+- Ten additional verified NSE script references (banner, ftp-anon,
+  ssh2-enum-algos, ssl-enum-ciphers, http-headers, http-enum, snmp-sysdescr,
+  smb-os-discovery, dns-service-discovery, vulners) with upstream category
+  metadata checked against NSEDoc on 2026-12-11.
+- New verified catalog entries: ZMap, Nuclei, sslscan, testssl.sh, xmltodict,
+  defusedxml, Dradis CE, Faraday, the Nmap service-probes file-format reference,
+  TryHackMe, and Hack The Box.
+- `awesome_nmap.duplicates` duplicate detection (IDs, normalized URLs,
+  repositories, names) and `awesome-nmap duplicates` command.
+- `awesome_nmap.audit` metadata audit reports and `awesome-nmap audit metadata`.
+- `awesome_nmap.nmapxml`, an offline Nmap XML parser producing host/service
+  inventories, with synthetic fixtures and tests.
+- `awesome-nmap export --format yaml`, `--json` output for `list`/`search`,
+  `version`, `duplicates`, and `audit` commands; `anmap` console-script alias.
+- `scripts/` wrapper entry points for common CLI commands.
+- MkDocs catalog site generation via `hooks.py` and `awesome_nmap.docsgen`:
+  category pages and per-resource detail pages built from the same YAML.
+- `docs/cli.md` CLI reference, `examples/xml/scan-sample.xml`, and
+  `examples/reports/inventory.json`.
+- GitHub Actions pinned to commit SHAs, a pip-audit dependency workflow, and
+  `.github/CODEOWNERS`.
+
+### Changed
+- GitHub Actions workflows now pin third-party actions to immutable commit SHAs.
+- Validate workflow additionally runs duplicate detection and an export smoke check.
 
 ### Notes
-- Starter resources remain pending maintainer verification.
+- Starter resources remain pending maintainer verification unless marked `verified`.
 - The existing root NPSL license must be preserved when applying this scaffold.

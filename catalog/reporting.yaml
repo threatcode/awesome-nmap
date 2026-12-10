@@ -54,3 +54,61 @@
   verification:
     status: pending
     checked_on: null
+- id: dradis
+  name: Dradis Framework Community Edition
+  description: Collaborative reporting and issue-tracking framework used to organize penetration test
+    findings and evidence.
+  url: https://github.com/dradis/dradis-ce
+  category: reporting
+  type: framework
+  tags:
+  - reporting
+  - collaboration
+  - issue-tracking
+  upstream:
+    repository: https://github.com/dradis/dradis-ce
+    license: GPL-2.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: faraday
+  name: Faraday
+  description: Open-source vulnerability management and security-workflow platform that aggregates
+    findings from multiple assessment tools.
+  url: https://github.com/infobyte/faraday
+  category: reporting
+  type: framework
+  tags:
+  - vulnerability-management
+  - reporting
+  - aggregation
+  upstream:
+    repository: https://github.com/infobyte/faraday
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages: []
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

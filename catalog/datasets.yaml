@@ -50,3 +50,31 @@
   verification:
     status: pending
     checked_on: null
+- id: nmap-service-probes
+  name: Nmap service probes file format
+  description: Official documentation for the nmap-service-probes file that defines service and
+    version detection probes.
+  url: https://nmap.org/book/vscan-fileformat.html
+  category: datasets
+  type: standard
+  tags:
+  - service-probes
+  - fingerprinting
+  - file-format
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: unknown
+    last_verified: null
+  verification:
+    status: pending
+    checked_on: null

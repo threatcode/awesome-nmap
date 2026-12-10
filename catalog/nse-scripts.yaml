@@ -32,7 +32,7 @@
     metadata.
   url: https://nmap.org/nsedoc/
   category: nse
-  type: script-reference
+  type: documentation
   tags:
   - nse
   - script-reference
@@ -107,11 +107,19 @@
     level: low
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
     status: verified
     checked_on: '2026-12-11'
+  nse:
+    script_name: http-title
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: http
+    protocol: tcp
 - id: ssl-cert
   name: ssl-cert
   description: Retrieves certificate metadata from an SSL/TLS service for authorized inventory and review.
@@ -138,11 +146,19 @@
     level: low
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
     status: verified
     checked_on: '2026-12-11'
+  nse:
+    script_name: ssl-cert
+    upstream_categories:
+    - default
+    - safe
+    - discovery
+    service: ssl
+    protocol: tcp
 - id: ssh-hostkey
   name: ssh-hostkey
   description: Retrieves SSH host-key fingerprints and related public-key information from an SSH service.
@@ -169,8 +185,400 @@
     level: low
     requires_authorization: true
   maintenance:
-    status: unknown
-    last_verified: null
+    status: active
+    last_verified: '2026-12-11'
   verification:
     status: verified
     checked_on: '2026-12-11'
+  nse:
+    script_name: ssh-hostkey
+    upstream_categories:
+    - safe
+    - default
+    - discovery
+    service: ssh
+    protocol: tcp
+- id: banner
+  name: banner
+  description: Connects to an open TCP port and prints the service banner sent within a short timeout.
+  url: https://nmap.org/nsedoc/scripts/banner.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - banner-grabbing
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: banner
+    upstream_categories:
+    - discovery
+    - safe
+    service: null
+    protocol: tcp
+- id: ftp-anon
+  name: ftp-anon
+  description: Checks whether an FTP server permits anonymous logins and lists the root directory when
+    it does.
+  url: https://nmap.org/nsedoc/scripts/ftp-anon.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ftp
+  - anonymous-access
+  - auth
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ftp-anon
+    upstream_categories:
+    - default
+    - auth
+    - safe
+    service: ftp
+    protocol: tcp
+- id: ssh2-enum-algos
+  name: ssh2-enum-algos
+  description: Reports the key-exchange, host-key, encryption, MAC, and compression algorithms offered
+    by an SSH2 server.
+  url: https://nmap.org/nsedoc/scripts/ssh2-enum-algos.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - ssh
+  - algorithm-enumeration
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ssh2-enum-algos
+    upstream_categories:
+    - safe
+    - discovery
+    service: ssh
+    protocol: tcp
+- id: ssl-enum-ciphers
+  name: ssl-enum-ciphers
+  description: Initiates repeated TLS connections to enumerate accepted cipher suites and compressors;
+    it is noisy and categorized intrusive upstream.
+  url: https://nmap.org/nsedoc/scripts/ssl-enum-ciphers.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - tls
+  - cipher-enumeration
+  - intrusive
+  - discovery
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: ssl-enum-ciphers
+    upstream_categories:
+    - discovery
+    - intrusive
+    service: ssl
+    protocol: tcp
+- id: http-headers
+  name: http-headers
+  description: Performs a HEAD request against a web server root and displays the returned HTTP headers.
+  url: https://nmap.org/nsedoc/scripts/http-headers.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - http
+  - headers
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-headers
+    upstream_categories:
+    - discovery
+    - safe
+    service: http
+    protocol: tcp
+- id: http-enum
+  name: http-enum
+  description: Enumerates directories used by popular web applications using a fingerprint database;
+    upstream categorizes it as discovery, intrusive, and vuln.
+  url: https://nmap.org/nsedoc/scripts/http-enum.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - http
+  - directory-enumeration
+  - intrusive
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: http-enum
+    upstream_categories:
+    - discovery
+    - intrusive
+    - vuln
+    service: http
+    protocol: tcp
+- id: snmp-sysdescr
+  name: snmp-sysdescr
+  description: Queries an SNMP service for system description and uptime information.
+  url: https://nmap.org/nsedoc/scripts/snmp-sysdescr.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - snmp
+  - system-information
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: snmp-sysdescr
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: snmp
+    protocol: udp
+- id: smb-os-discovery
+  name: smb-os-discovery
+  description: Attempts to determine operating system, computer name, domain, workgroup, and system
+    time over SMB.
+  url: https://nmap.org/nsedoc/scripts/smb-os-discovery.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - smb
+  - os-detection
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: smb-os-discovery
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: microsoft-ds
+    protocol: tcp
+- id: dns-service-discovery
+  name: dns-service-discovery
+  description: Uses DNS Service Discovery to enumerate services advertised by a host, typically on UDP
+    port 5353.
+  url: https://nmap.org/nsedoc/scripts/dns-service-discovery.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - dns
+  - mdns
+  - zeroconf
+  - discovery
+  - safe
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: low
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: dns-service-discovery
+    upstream_categories:
+    - default
+    - discovery
+    - safe
+    service: zeroconf
+    protocol: udp
+- id: vulners
+  name: vulners
+  description: Queries the vulners.com API for known vulnerabilities matching software versions detected
+    during a scan; sends version data to a third-party service.
+  url: https://nmap.org/nsedoc/scripts/vulners.html
+  category: nse
+  type: script-reference
+  tags:
+  - nse
+  - vulnerability-intelligence
+  - cpe
+  - external
+  - safe
+  - vuln
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - cross-platform
+    languages:
+    - lua
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+  nse:
+    script_name: vulners
+    upstream_categories:
+    - vuln
+    - safe
+    - external
+    service: null
+    protocol: tcp
