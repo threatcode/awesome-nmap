@@ -4,6 +4,8 @@ All notable changes to this project are documented here. This project follows a 
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-11
+
 ### Added
 - Initial structured catalog and schema.
 - Python catalog CLI, validation, README generation, and optional link checker.
