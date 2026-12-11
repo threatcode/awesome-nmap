@@ -23,7 +23,7 @@ without explicit maintainer authorization.
 - [x] Push the tag only with maintainer approval.
 - [x] Create the GitHub release with notes covering: catalog additions/removals, tooling changes, schema changes (if any), and known limitations.
 - [ ] Verify the documentation site builds and deploys (GitHub Pages) after the tag push.
-- [ ] Verify `pip install awesome-nmap-catalog` (or the chosen distribution name) installs the CLI if the package is published; otherwise document that installation is source-only.
+- [x] Verify `pip install awesome-nmap-catalog` installs the CLI (published to PyPI as `awesome-nmap-catalog` 1.0.1; `awesome-nmap`/`anmap` entry points verified in a clean venv).
 
 ## Post-release
 
