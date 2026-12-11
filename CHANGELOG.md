@@ -21,6 +21,12 @@ All notable changes to this project are documented here. This project follows a 
   security links the authorized-assessment guide; FAQ updated to reflect
   that all entries are now verified; index lists the guide set.
 
+### Changed
+- PyPI publishing now uses OIDC trusted publishing instead of the long-lived
+  `PYPI_API_TOKEN` secret. The publish job requests `id-token: write` and the
+  `pypa/gh-action-pypi-publish` step no longer passes a password. Publishing
+  requires a trusted publisher registered on PyPI for the `pypi` environment.
+
 ## [1.0.1] - 2026-12-11
 
 ### Fixed

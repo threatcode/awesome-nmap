@@ -15,6 +15,7 @@ without explicit maintainer authorization.
 - [ ] All catalog entries intended for release are reviewed; `pending` entries are acceptable but must not be described as verified.
 - [ ] No secrets, credentials, real target inventories, or private scan output exist anywhere in the repository.
 - [x] License situation is resolved: MIT `LICENSE` covers project code, documentation, and catalog data; upstream licenses are recorded per entry and `LICENSE.PRESERVE.md` guidance is followed.
+- [ ] PyPI trusted publishing is configured: the GitHub `pypi` environment exists and PyPI has a trusted publisher for `threatcode/awesome-nmap`, workflow `release.yml`, tag pattern `v*`. Publishing uses OIDC; no `PYPI_API_TOKEN` secret is required.
 - [ ] CI workflows are green on the release commit, including the scheduled link-check report reviewed by a maintainer.
 
 ## Release
