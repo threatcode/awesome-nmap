@@ -11,7 +11,14 @@ import yaml
 
 from . import __version__
 from .audit import audit_metadata
-from .catalog import CATALOG_DIR, CatalogError, export_catalog, load_catalog, validate_catalog
+from .catalog import (
+    CATALOG_DIR,
+    SCHEMA_PATH,
+    CatalogError,
+    export_catalog,
+    load_catalog,
+    validate_catalog,
+)
 from .duplicates import find_duplicates
 from .generator import render_catalog, update_readme
 
@@ -196,7 +203,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     def add_catalog_args(p: argparse.ArgumentParser) -> None:
         p.add_argument("--catalog-dir", type=Path, default=CATALOG_DIR)
-        p.add_argument("--schema", type=Path, default=ROOT / "schemas" / "catalog-entry.schema.json")
+        p.add_argument("--schema", type=Path, default=SCHEMA_PATH)
 
     p = sub.add_parser("version", help="print the package version")
     p.set_defaults(func=cmd_version)

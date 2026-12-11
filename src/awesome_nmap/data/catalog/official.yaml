@@ -1,0 +1,173 @@
+- id: nmap-official
+  name: Nmap official website
+  description: The official home of Nmap, including downloads, documentation, news, and project information.
+  url: https://nmap.org/
+  category: official
+  type: documentation
+  tags:
+  - official
+  - downloads
+  - project
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-documentation
+  name: Nmap documentation
+  description: The official documentation index for Nmap installation, usage, reference material, and
+    related topics.
+  url: https://nmap.org/docs.html
+  category: official
+  type: documentation
+  tags:
+  - manual
+  - reference
+  - documentation
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-book
+  name: Nmap Network Scanning book
+  description: The official online book covering Nmap discovery, port scanning, service detection, and
+    output.
+  url: https://nmap.org/book/
+  category: official
+  type: book
+  tags:
+  - book
+  - learning
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-source
+  name: Nmap source repository
+  description: The upstream source repository for Nmap and its maintained project files.
+  url: https://github.com/nmap/nmap
+  category: official
+  type: collection
+  tags:
+  - source-code
+  - upstream
+  upstream:
+    repository: https://github.com/nmap/nmap
+    license: NPSL 0.95
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nping
+  name: Nping
+  description: An open-source tool for generating network packets for probing, analysis, and response-time
+    measurement; part of the Nmap project.
+  url: https://nmap.org/nping/
+  category: official
+  type: tool
+  tags:
+  - packet-crafting
+  - probing
+  - nmap-suite
+  upstream:
+    repository: 'https://github.com/nmap/nmap'
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    - bsd
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ncrack
+  name: Ncrack
+  description: A high-speed network authentication cracking tool for auditing password strength of SSH,
+    FTP, Telnet, HTTP, SMB, POP3, and other services; use only with explicit authorization.
+  url: https://nmap.org/ncrack/
+  category: official
+  type: tool
+  tags:
+  - authentication-auditing
+  - brute-force
+  - nmap-suite
+  upstream:
+    repository: 'https://github.com/nmap/nmap'
+    license: NPSL 0.95 (same as Nmap)
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    - bsd
+    languages:
+    - c
+    nmap_required: false
+  risk:
+    level: high
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

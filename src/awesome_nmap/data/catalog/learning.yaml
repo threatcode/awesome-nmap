@@ -1,0 +1,304 @@
+- id: nmap-manual
+  name: Nmap reference guide
+  description: The official Nmap reference guide describing command-line options, scan techniques, and
+    output.
+  url: https://nmap.org/book/man.html
+  category: learning
+  type: documentation
+  tags:
+  - manual
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-port-scanning-techniques
+  name: Port scanning techniques
+  description: The official documentation describing Nmap port scanning techniques, timing, and firewall
+    interaction.
+  url: https://nmap.org/book/man-port-scanning-techniques.html
+  category: learning
+  type: documentation
+  tags:
+  - port-scanning
+  - techniques
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: awesome-manifesto
+  name: Awesome manifesto
+  description: The curation principles for high-quality Awesome lists, including relevance, descriptions,
+    and licensing.
+  url: https://github.com/sindresorhus/awesome/blob/main/awesome.md
+  category: learning
+  type: guide
+  tags:
+  - curation
+  - contributing
+  upstream:
+    repository: https://github.com/sindresorhus/awesome/blob/main/awesome.md
+    license: CC0-1.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: tryhackme
+  name: TryHackMe
+  description: Hands-on cybersecurity training platform with guided rooms and labs covering network
+    and web fundamentals.
+  url: https://tryhackme.com/
+  category: learning
+  type: course
+  tags:
+  - labs
+  - training
+  - practice
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: hackthebox
+  name: Hack The Box
+  description: Cybersecurity training platform offering controlled machines and challenges for
+    practicing reconnaissance and enumeration.
+  url: https://www.hackthebox.com/
+  category: learning
+  type: course
+  tags:
+  - labs
+  - training
+  - practice
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: portswigger-academy
+  name: PortSwigger Web Security Academy
+  description: Free, hands-on web security training labs maintained by PortSwigger covering vulnerability
+    classes and exploitation concepts.
+  url: https://portswigger.net/web-security
+  category: learning
+  type: course
+  tags:
+  - web-security
+  - labs
+  - training
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: overthewire-bandit
+  name: OverTheWire Bandit
+  description: A wargame that teaches Linux command-line and security fundamentals through progressive
+    challenges.
+  url: https://overthewire.org/wargames/bandit/
+  category: learning
+  type: course
+  tags:
+  - linux
+  - fundamentals
+  - wargame
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: root-me
+  name: Root-Me
+  description: A community platform of cybersecurity challenges covering network, web, crypto, and
+    programming topics.
+  url: https://www.root-me.org/
+  category: learning
+  type: course
+  tags:
+  - challenges
+  - ctf
+  - community
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: owasp-wstg
+  name: OWASP Web Security Testing Guide
+  description: The OWASP guide describing a framework and test cases for web application security testing.
+  url: https://owasp.org/www-project-web-security-testing-guide/
+  category: learning
+  type: guide
+  tags:
+  - web-security
+  - testing
+  - owasp
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-cheat-sheet
+  name: Nmap Cheat Sheet
+  description: A practical reference of common Nmap commands, flags, and scanning workflows maintained by
+    StationX.
+  url: https://stationx.net/nmap-cheat-sheet/
+  category: learning
+  type: guide
+  tags:
+  - nmap
+  - cheat-sheet
+  - reference
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: hacktricks
+  name: HackTricks
+  description: A collaborative knowledge base of penetration testing techniques, tools, and methodologies.
+  url: https://hacktricks.wiki/
+  category: learning
+  type: guide
+  tags:
+  - pentesting
+  - methodology
+  - knowledge-base
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

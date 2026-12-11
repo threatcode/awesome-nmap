@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "awesome-nmap-catalog"
-version = "1.0.0"
+version = "1.0.1"
 description = "Catalog and validation tooling for the Awesome Nmap knowledge base"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -44,6 +44,9 @@ anmap = "awesome_nmap.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+awesome_nmap = ["data/**"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

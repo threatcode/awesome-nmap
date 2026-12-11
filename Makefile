@@ -22,7 +22,11 @@ validate:
 generate:
 	awesome-nmap generate
 
+sync-data:
+	python scripts/sync_data.py
+
 check:
+	python scripts/sync_data.py --check
 	awesome-nmap validate
 	awesome-nmap generate --check
 	pytest

@@ -11,9 +11,11 @@ from urllib.parse import urlparse
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-DEFAULT_ROOT = Path(__file__).resolve().parents[2]
-SCHEMA_PATH = DEFAULT_ROOT / "schemas" / "catalog-entry.schema.json"
-CATALOG_DIR = DEFAULT_ROOT / "catalog"
+# Catalog data ships inside the package (synced from the contributor-facing
+# catalog/ and schemas/ directories by scripts/sync_data.py).
+DATA_DIR = Path(__file__).resolve().parent / "data"
+SCHEMA_PATH = DATA_DIR / "schemas" / "catalog-entry.schema.json"
+CATALOG_DIR = DATA_DIR / "catalog"
 
 
 class CatalogError(Exception):

@@ -1,0 +1,56 @@
+- id: zenmap
+  name: Zenmap
+  description: The graphical user interface historically distributed with Nmap for building and reviewing
+    scan profiles and results.
+  url: https://nmap.org/zenmap/
+  category: integrations
+  type: integration
+  tags:
+  - gui
+  - profiles
+  - visualization
+  - nmap
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: maintenance
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: ivre-integration
+  name: IVRE Nmap integration
+  description: IVRE documents workflows for importing and analyzing Nmap scan results in a network inventory.
+  url: https://ivre.rocks/
+  category: integrations
+  type: integration
+  tags:
+  - xml
+  - inventory
+  - visualization
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

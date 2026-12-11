@@ -4,6 +4,17 @@ All notable changes to this project are documented here. This project follows a 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-11
+
+### Fixed
+- The 1.0.0 wheel did not include catalog data or the JSON schema, so the
+  installed CLI could not load the catalog, and `awesome-nmap version`
+  reported a stale 0.1.0. Catalog YAML and the schema now ship as package
+  data under `src/awesome_nmap/data/`, synced from the contributor-facing
+  `catalog/` and `schemas/` directories by `scripts/sync_data.py`
+  (`make sync-data`; `make check` verifies they are in sync). The CLI
+  version is now read from package metadata.
+
 ## [1.0.0] - 2026-12-11
 
 ### Added

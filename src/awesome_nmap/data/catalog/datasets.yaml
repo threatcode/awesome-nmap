@@ -1,0 +1,387 @@
+- id: nmap-os-fingerprints
+  name: Nmap OS detection reference
+  description: The official documentation describing Nmap operating-system detection and fingerprint interpretation.
+  url: https://nmap.org/book/osdetect.html
+  category: datasets
+  type: documentation
+  tags:
+  - fingerprinting
+  - os-detection
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-service-version
+  name: Nmap service and version detection reference
+  description: The official documentation describing service probes and version detection behavior.
+  url: https://nmap.org/book/vscan.html
+  category: datasets
+  type: documentation
+  tags:
+  - service-detection
+  - fingerprinting
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nmap-service-probes
+  name: Nmap service probes file format
+  description: Official documentation for the nmap-service-probes file that defines service and
+    version detection probes.
+  url: https://nmap.org/book/vscan-fileformat.html
+  category: datasets
+  type: standard
+  tags:
+  - service-probes
+  - fingerprinting
+  - file-format
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: seclists
+  name: SecLists
+  description: A large collection of security-related wordlists, fuzzing payloads, usernames, and directory
+    listings for authorized testing.
+  url: https://github.com/danielmiessler/SecLists
+  category: datasets
+  type: dataset
+  tags:
+  - wordlists
+  - payloads
+  - fuzzing
+  upstream:
+    repository: 'https://github.com/danielmiessler/SecLists'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: payloads-all-the-things
+  name: PayloadsAllTheThings
+  description: A community-driven repository of useful payloads, bypass techniques, and cheat sheets for
+    web application security testing.
+  url: https://github.com/swisskyrepo/PayloadsAllTheThings
+  category: datasets
+  type: dataset
+  tags:
+  - payloads
+  - web-security
+  - cheat-sheets
+  upstream:
+    repository: 'https://github.com/swisskyrepo/PayloadsAllTheThings'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: nuclei-templates
+  name: Nuclei Templates
+  description: The official, continuously updated template repository for the Nuclei vulnerability scanner.
+  url: https://github.com/projectdiscovery/nuclei-templates
+  category: datasets
+  type: dataset
+  tags:
+  - nuclei
+  - templates
+  - vulnerability-checks
+  upstream:
+    repository: 'https://github.com/projectdiscovery/nuclei-templates'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: mitre-attack
+  name: MITRE ATT&CK
+  description: The MITRE ATT&CK knowledge base of adversary tactics and techniques, distributed as STIX
+    data.
+  url: https://github.com/mitre-attack/attack-stix-data
+  category: datasets
+  type: collection
+  tags:
+  - threat-intelligence
+  - mitre
+  - stix
+  upstream:
+    repository: 'https://github.com/mitre-attack/attack-stix-data'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: sigma
+  name: Sigma
+  description: A generic, open signature format for describing log events used in detection engineering and
+    SIEM rules.
+  url: https://github.com/SigmaHQ/sigma
+  category: datasets
+  type: dataset
+  tags:
+  - detection
+  - siem
+  - signatures
+  upstream:
+    repository: 'https://github.com/SigmaHQ/sigma'
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: gtfobins
+  name: GTFOBins
+  description: A curated list of Unix binaries that can be used to bypass local security restrictions in
+    authorized assessments.
+  url: https://gtfobins.github.io/
+  category: datasets
+  type: collection
+  tags:
+  - privesc
+  - unix
+  - reference
+  upstream:
+    repository: 'https://github.com/GTFOBins/GTFOBins.github.io'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: lobas
+  name: LOLBAS
+  description: A catalog of living-off-the-land binaries, scripts, and libraries on Windows used for
+    authorized security testing.
+  url: https://lolbas-project.github.io/
+  category: datasets
+  type: collection
+  tags:
+  - privesc
+  - windows
+  - reference
+  upstream:
+    repository: 'https://github.com/LOLBAS-Project/LOLBAS'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: atomic-red-team
+  name: Atomic Red Team
+  description: A library of small, portable tests mapped to MITRE ATT&CK techniques for validating security
+    controls.
+  url: https://github.com/redcanaryco/atomic-red-team
+  category: datasets
+  type: collection
+  tags:
+  - mitre-attack
+  - detection-testing
+  - red-team
+  upstream:
+    repository: 'https://github.com/redcanaryco/atomic-red-team'
+    license: MIT
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: exploit-db
+  name: Exploit-DB
+  description: A public archive of exploits and vulnerable software for security research and authorized
+    penetration testing.
+  url: https://exploit-db.com/
+  category: datasets
+  type: dataset
+  tags:
+  - exploits
+  - vulnerability-research
+  - archive
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: cisa-kev
+  name: CISA Known Exploited Vulnerabilities
+  description: The CISA catalog of vulnerabilities known to be actively exploited, useful for prioritizing
+    remediation.
+  url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  category: datasets
+  type: dataset
+  tags:
+  - cve
+  - kev
+  - vulnerability-intelligence
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: first-epss
+  name: FIRST EPSS
+  description: The Exploit Prediction Scoring System by FIRST, providing probabilistic scores that a CVE
+    will be exploited in the wild.
+  url: https://www.first.org/epss/
+  category: datasets
+  type: dataset
+  tags:
+  - cve
+  - scoring
+  - vulnerability-intelligence
+  upstream:
+    repository: null
+    license: null
+  metadata:
+    platforms:
+    - cross-platform
+    languages: []
+    nmap_required: false
+  risk:
+    level: informational
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
