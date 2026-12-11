@@ -1,5 +1,20 @@
 # Getting started
 
+## Browse the catalog
+
+The catalog is data-driven: YAML files under `catalog/` are the source of truth, validated against a JSON Schema and rendered into this site and the README.
+
+```bash
+pip install awesome-nmap-catalog
+awesome-nmap list            # all entries
+awesome-nmap list nse        # one category
+awesome-nmap search tls      # full-text search
+awesome-nmap show ssl-cert   # entry detail
+awesome-nmap export --format yaml > catalog.yaml
+```
+
+The `anmap` command is an alias for `awesome-nmap`. Every command supports `--json` where useful; see the [CLI reference](cli.md).
+
 ## Install Nmap
 
 Use the package or installer from the [official Nmap download page](https://nmap.org/download.html). Follow the operating-system-specific instructions and verify the installed version using the documented version option.

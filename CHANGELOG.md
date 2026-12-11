@@ -14,6 +14,12 @@ All notable changes to this project are documented here. This project follows a 
   assessment, and DNS assessment — each with scope, prerequisites,
   authorized-use requirements, lab examples (RFC 5737/doc ranges),
   limitations, and related catalog resources.
+- Documentation improvements: getting-started now documents installing the
+  package from PyPI and browsing the catalog via the CLI; fundamentals
+  links into the new guides; output-formats documents the
+  `awesome_nmap.nmapxml` parser API (verified against the test fixture);
+  security links the authorized-assessment guide; FAQ updated to reflect
+  that all entries are now verified; index lists the guide set.
 
 ## [1.0.1] - 2026-12-11
 

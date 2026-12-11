@@ -11,6 +11,22 @@ Nmap supports human-readable output and several file formats. For programmatic i
 - Avoid storing credentials, personal information, or sensitive topology longer than necessary.
 - Record tool version, scan timestamp, authorized scope, and relevant options separately where appropriate.
 
+## Parsing XML in Python
+
+This project ships `awesome_nmap.nmapxml`, an offline parser that turns Nmap XML into host and service inventories:
+
+```python
+from awesome_nmap.nmapxml import parse_file, iter_ports
+
+inventory = parse_file("scan.xml")
+for host in inventory["hosts"]:
+    print(host.get("addresses"), host.get("status"))
+for host, port in iter_ports(inventory, state="open"):
+    print(host, port["portid"], port.get("service", {}).get("name"))
+```
+
+`parse_xml` parses from a string, `parse_file` from disk, and `iter_ports` yields `(host, port)` pairs optionally filtered by state. It handles multiple hosts, TCP/UDP, open/closed/filtered states, IPv4/IPv6, host scripts, missing fields, and raises `NmapXMLError` on malformed input. A synthetic fixture lives at `tests/fixtures/nmap-sample.xml`, and a parsed example at `examples/reports/inventory.json`.
+
 ## Illustrative command
 
 For a local machine you administer, an XML output file can be created with a local-only target:

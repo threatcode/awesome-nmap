@@ -6,7 +6,7 @@ No. It is a curated resource catalog and local catalog-management CLI. It does n
 
 ## Are all catalog entries verified?
 
-No. Starter entries are marked `pending`. Maintainers should verify the target page and content before setting `verification.status` to `verified`.
+All 146 entries were checked against upstream sources on 2026-12-11 and are marked `verified`. New community submissions start as `pending` and are promoted only after a maintainer checks the resource. Periodic link checks run weekly via CI; their reports are advisory because network errors do not prove a resource is gone.
 
 ## Does `safe` mean an NSE script cannot cause harm?
 

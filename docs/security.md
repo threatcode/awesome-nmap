@@ -4,7 +4,7 @@ Nmap is a dual-use tool. Use it only on networks and systems you own or where yo
 
 ## Authorization and scope
 
-Written authorization should identify target IPs/domains, excluded systems, allowed scan types, time windows, rate limits, data retention, third-party dependencies, and an emergency stop contact. Do not infer authorization from public accessibility, a bug bounty logo, or a network relationship.
+Written authorization should identify target IPs/domains, excluded systems, allowed scan types, time windows, rate limits, data retention, third-party dependencies, and an emergency stop contact. Do not infer authorization from public accessibility, a bug bounty logo, or a network relationship. The [authorized assessment guide](guides/authorized-assessment.md) walks through scope documentation in practice.
 
 ## Minimize impact
 

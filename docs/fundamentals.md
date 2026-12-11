@@ -18,8 +18,8 @@ A port reported as `filtered` does not necessarily mean a firewall rule is the o
 ## Recommended learning path
 
 1. Read the [official reference guide](https://nmap.org/book/man.html).
-2. Learn port states and host discovery.
-3. Study service/version detection.
-4. Learn XML output and parsing.
-5. Read the NSE safety guidance before selecting scripts.
+2. Learn port states and host discovery — see [Network discovery](guides/network-discovery.md) and [Port enumeration](guides/port-enumeration.md).
+3. Study service/version detection — see [Service detection](guides/service-detection.md).
+4. Learn XML output and parsing — see [Output formats](output-formats.md).
+5. Read the NSE safety guidance before selecting scripts — see [NSE guide](nse-guide.md).
 6. Practice only in a controlled lab.
