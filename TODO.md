@@ -49,5 +49,6 @@ implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md
 
 ## Future distribution
 
-- [ ] Review package publishing permissions and trusted publishing before releasing to PyPI.
+- [x] Package published to PyPI as `awesome-nmap-catalog`; tag-triggered release workflow added (`release.yml`, `PYPI_API_TOKEN` secret).
+- [ ] Consider migrating PyPI publishing to trusted publishing (OIDC) and removing the long-lived `PYPI_API_TOKEN` secret.
 - [ ] Keep website data generated from the YAML catalog (already enforced via `hooks.py`).

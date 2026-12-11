@@ -19,8 +19,8 @@ without explicit maintainer authorization.
 
 ## Release
 
-- [x] Create an annotated tag `vX.Y.Z` on the release commit. (`v1.0.0` on `b478ed6`)
-- [x] Push the tag only with maintainer approval.
+- [x] Create an annotated tag `vX.Y.Z` on the release commit. (`v1.0.0` on `b478ed6`, `v1.0.1` on `a1ba72d`)
+- [x] Push the tag only with maintainer approval. **Pushing any `v*` tag triggers `.github/workflows/release.yml`, which builds and publishes to PyPI automatically.**
 - [x] Create the GitHub release with notes covering: catalog additions/removals, tooling changes, schema changes (if any), and known limitations.
 - [ ] Verify the documentation site builds and deploys (GitHub Pages) after the tag push.
 - [x] Verify `pip install awesome-nmap-catalog` installs the CLI (published to PyPI as `awesome-nmap-catalog` 1.0.1; `awesome-nmap`/`anmap` entry points verified in a clean venv).

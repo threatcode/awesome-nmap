@@ -73,6 +73,9 @@ All notable changes to this project are documented here. This project follows a 
   own upstream licenses. `LICENSE.PRESERVE.md` was rewritten as contributor
   guidance for upstream content, and `APPLYING.md`, `README.md`, `PLAN.md`,
   `TODO.md`, and `RELEASE.md` updated to reflect the decision.
+- Added `.github/workflows/release.yml`: pushing a `v*` tag builds the
+  distributions, runs `twine check`, and publishes to PyPI using the
+  `PYPI_API_TOKEN` repository secret. All actions pinned to commit SHAs.
 - GitHub Actions pinned to commit SHAs, a pip-audit dependency workflow, and
   `.github/CODEOWNERS`.
 
