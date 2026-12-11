@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This project follows a 
 
 ## [Unreleased]
 
+### Added
+- Eight verified catalog entries (2026-12-11): automation frameworks
+  AutoRecon, Osmedeus, and ReconFTW; reporting platform DefectDojo; and
+  security-platform integrations Wazuh, MISP, Shuffle SOAR, and Cortex.
+  Catalog now has 146 entries.
+
 ## [1.0.1] - 2026-12-11
 
 ### Fixed

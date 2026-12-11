@@ -54,3 +54,122 @@
   verification:
     status: verified
     checked_on: '2026-12-11'
+- id: wazuh
+  name: Wazuh
+  description: An open-source XDR and SIEM platform for endpoint and cloud security monitoring, log
+    analysis, and incident response.
+  url: https://github.com/wazuh/wazuh
+  category: integrations
+  type: integration
+  tags:
+  - siem
+  - xdr
+  - log-analysis
+  - incident-response
+  upstream:
+    repository: 'https://github.com/wazuh/wazuh'
+    license: null
+  metadata:
+    platforms:
+    - linux
+    - macos
+    - windows
+    languages: []
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: misp
+  name: MISP
+  description: An open-source threat intelligence platform for sharing, storing, and correlating indicators
+    of compromise.
+  url: https://github.com/MISP/MISP
+  category: integrations
+  type: integration
+  tags:
+  - threat-intelligence
+  - ioc
+  - sharing
+  upstream:
+    repository: 'https://github.com/MISP/MISP'
+    license: AGPL-3.0
+  metadata:
+    platforms:
+    - linux
+    languages:
+    - php
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: shuffle
+  name: Shuffle SOAR
+  description: An open-source SOAR platform for orchestrating security automation, response workflows, and
+    third-party integrations.
+  url: https://github.com/Shuffle/Shuffle
+  category: integrations
+  type: integration
+  tags:
+  - soar
+  - automation
+  - orchestration
+  upstream:
+    repository: 'https://github.com/Shuffle/Shuffle'
+    license: AGPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - python
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: cortex
+  name: Cortex
+  description: An analysis engine that executes analyzers on observables to support the Cortex/TheHive
+    security-operations ecosystem.
+  url: https://github.com/TheHive-Project/Cortex
+  category: integrations
+  type: integration
+  tags:
+  - analysis-engine
+  - observables
+  - thehive
+  upstream:
+    repository: 'https://github.com/TheHive-Project/Cortex'
+    license: AGPL-3.0
+  metadata:
+    platforms:
+    - linux
+    languages:
+    - scala
+    nmap_required: false
+  risk:
+    level: low
+    requires_authorization: false
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

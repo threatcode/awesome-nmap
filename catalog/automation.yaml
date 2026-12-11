@@ -53,3 +53,94 @@
   verification:
     status: verified
     checked_on: '2026-12-11'
+- id: autorecon
+  name: AutoRecon
+  description: An automated network reconnaissance framework that orchestrates Nmap and companion tools to
+    produce structured assessment reports.
+  url: https://github.com/AutoRecon/AutoRecon
+  category: automation
+  type: framework
+  tags:
+  - automation
+  - reconnaissance
+  - reporting
+  - nmap-integration
+  upstream:
+    repository: 'https://github.com/AutoRecon/AutoRecon'
+    license: GPL-3.0
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - python
+    nmap_required: true
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: osmedeus
+  name: Osmedeus
+  description: An automated reconnaissance workflow engine that chains scanning and enumeration tools for
+    attack-surface discovery.
+  url: https://github.com/j3ssie/osmedeus
+  category: automation
+  type: framework
+  tags:
+  - automation
+  - reconnaissance
+  - workflow
+  upstream:
+    repository: 'https://github.com/j3ssie/osmedeus'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - bash
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'
+- id: reconftw
+  name: ReconFTW
+  description: An automated reconnaissance script that chains multiple scanning tools into a single
+    repeatable workflow.
+  url: https://github.com/six2dez/reconftw
+  category: automation
+  type: tool
+  tags:
+  - automation
+  - reconnaissance
+  - workflow
+  upstream:
+    repository: 'https://github.com/six2dez/reconftw'
+    license: MIT
+  metadata:
+    platforms:
+    - linux
+    - macos
+    languages:
+    - bash
+    nmap_required: false
+  risk:
+    level: moderate
+    requires_authorization: true
+  maintenance:
+    status: active
+    last_verified: '2026-12-11'
+  verification:
+    status: verified
+    checked_on: '2026-12-11'

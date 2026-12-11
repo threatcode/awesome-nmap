@@ -53,8 +53,11 @@ awesome-nmap generate --check
 
 ### Automation and workflows
 
+- [AutoRecon](https://github.com/AutoRecon/AutoRecon) — An automated network reconnaissance framework that orchestrates Nmap and companion tools to produce structured assessment reports. (`verified`; risk: `moderate`).
 - [Nmap Scripting Engine](https://nmap.org/book/nse-usage.html) — Nmap extension framework for running scripts that gather information and perform network checks. (`verified`; risk: `moderate`).
 - [Nmap XML document type definition](https://svn.nmap.org/nmap/docs/nmap.dtd) — The upstream Nmap XML DTD that describes the structure of machine-readable Nmap output. (`verified`; risk: `informational`).
+- [Osmedeus](https://github.com/j3ssie/osmedeus) — An automated reconnaissance workflow engine that chains scanning and enumeration tools for attack-surface discovery. (`verified`; risk: `moderate`).
+- [ReconFTW](https://github.com/six2dez/reconftw) — An automated reconnaissance script that chains multiple scanning tools into a single repeatable workflow. (`verified`; risk: `moderate`).
 
 ### Datasets and fingerprints
 
@@ -75,7 +78,11 @@ awesome-nmap generate --check
 
 ### Integrations
 
+- [Cortex](https://github.com/TheHive-Project/Cortex) — An analysis engine that executes analyzers on observables to support the Cortex/TheHive security-operations ecosystem. (`verified`; risk: `low`).
 - [IVRE Nmap integration](https://ivre.rocks/) — IVRE documents workflows for importing and analyzing Nmap scan results in a network inventory. (`verified`; risk: `moderate`).
+- [MISP](https://github.com/MISP/MISP) — An open-source threat intelligence platform for sharing, storing, and correlating indicators of compromise. (`verified`; risk: `low`).
+- [Shuffle SOAR](https://github.com/Shuffle/Shuffle) — An open-source SOAR platform for orchestrating security automation, response workflows, and third-party integrations. (`verified`; risk: `low`).
+- [Wazuh](https://github.com/wazuh/wazuh) — An open-source XDR and SIEM platform for endpoint and cloud security monitoring, log analysis, and incident response. (`verified`; risk: `low`).
 - [Zenmap](https://nmap.org/zenmap/) — The graphical user interface historically distributed with Nmap for building and reviewing scan profiles and results. (`verified`; risk: `moderate`).
 
 ### Learning resources
@@ -175,6 +182,7 @@ awesome-nmap generate --check
 
 ### Reporting and visualization
 
+- [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) — An open-source vulnerability management platform for tracking, measuring, and reporting security findings across tools. (`verified`; risk: `low`).
 - [Dradis Framework Community Edition](https://github.com/dradis/dradis-ce) — Collaborative reporting and issue-tracking framework used to organize penetration test findings and evidence. (`verified`; risk: `low`).
 - [Faraday](https://github.com/infobyte/faraday) — Open-source vulnerability management and security-workflow platform that aggregates findings from multiple assessment tools. (`verified`; risk: `low`).
 - [IVRE](https://github.com/ivre/ivre) — An open-source network recon framework that can store, enrich, query, and visualize scan results. (`verified`; risk: `moderate`).
