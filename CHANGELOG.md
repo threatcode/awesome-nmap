@@ -5,6 +5,9 @@ All notable changes to this project are documented here. This project follows a 
 ## [Unreleased]
 
 ### Added
+- `DEPRECATION.md`: a transparent policy for downgrading, deprecating, and
+  removing catalog entries, using the existing verification and maintenance
+  statuses and requiring evidence, review, and a changelog record.
 - Eight verified catalog entries (2026-12-11): automation frameworks
   AutoRecon, Osmedeus, and ReconFTW; reporting platform DefectDojo; and
   security-platform integrations Wazuh, MISP, Shuffle SOAR, and Cortex.

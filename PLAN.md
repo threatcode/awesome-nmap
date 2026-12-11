@@ -114,7 +114,7 @@ Awesome Nmap is a GitHub-first, community-maintained knowledge catalog for Nmap.
 - [ ] Assign category maintainers.
 - [ ] Review stale and unreachable items monthly.
 - [ ] Publish release notes and a changelog (`RELEASE.md` checklist added).
-- [ ] Establish a transparent deprecation/removal policy.
+- [x] Establish a transparent deprecation/removal policy (`DEPRECATION.md`).
 - Exit: catalog health can be maintained by multiple contributors.
 
 ## Definition of done

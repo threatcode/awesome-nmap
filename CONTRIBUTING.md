@@ -69,4 +69,5 @@ The link checker contacts external sites. It is not part of the default local va
 - Include source URLs and the basis for any verification or risk claim.
 - Do not include real target details, credentials, tokens, private scan results, or sensitive network maps.
 - Update `CHANGELOG.md` when a change materially affects the project or its published catalog contract.
+- Follow [DEPRECATION.md](DEPRECATION.md) when proposing a removal or a status change for an existing entry.
 - Be responsive to maintainer review and keep entries accurate.

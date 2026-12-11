@@ -246,7 +246,7 @@ awesome-nmap generate --check
 
 The YAML files under `catalog/` are the source of truth. JSON Schema validates their structure; the CLI checks IDs, URLs, categories, and metadata; the README generator renders this page deterministically. Catalog entries start as `pending` until a maintainer reviews the resource and records a verification date.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [PLAN.md](PLAN.md), [TODO.md](TODO.md), and [APPLYING.md](APPLYING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md), [DEPRECATION.md](DEPRECATION.md), [PLAN.md](PLAN.md), [TODO.md](TODO.md), and [APPLYING.md](APPLYING.md).
 
 ## Safety and responsible use
 
