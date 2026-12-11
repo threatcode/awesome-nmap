@@ -9,6 +9,11 @@ All notable changes to this project are documented here. This project follows a 
   AutoRecon, Osmedeus, and ReconFTW; reporting platform DefectDojo; and
   security-platform integrations Wazuh, MISP, Shuffle SOAR, and Cortex.
   Catalog now has 146 entries.
+- Six new assessment guides under `docs/guides/`: network discovery, port
+  enumeration, service detection, operating-system detection, TLS
+  assessment, and DNS assessment — each with scope, prerequisites,
+  authorized-use requirements, lab examples (RFC 5737/doc ranges),
+  limitations, and related catalog resources.
 
 ## [1.0.1] - 2026-12-11
 

@@ -34,10 +34,13 @@ implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md
 
 ## Documentation
 
+- [x] Core guides added: authorized assessment, network discovery, port enumeration,
+      service detection, OS detection, web service discovery, TLS assessment, DNS assessment.
 - [ ] Have an Nmap-experienced reviewer verify scan terminology, NSE category descriptions, and guide accuracy.
 - [ ] Test local-only command examples on a controlled machine.
 - [ ] Review all guides for clear authorization language.
-- [ ] Consider additional guides (port enumeration, service detection, OS detection, TLS/DNS assessment) as demand grows.
+- [ ] Consider additional guides (e.g., web vulnerability assessment methodology,
+      reporting workflows, automation pipelines) as demand grows.
 
 ## Release
 
