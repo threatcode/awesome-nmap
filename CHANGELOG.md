@@ -25,6 +25,11 @@ All notable changes to this project are documented here. This project follows a 
   that all entries are now verified; index lists the guide set.
 
 ### Changed
+- `PLAN.md` reorganized into current state, in-progress, blocked, backlog, and
+  release/operations sections. Completed implementation history and duplicated
+  phases were removed; architecture decisions and the definition of done are
+  unchanged. Remaining work records the default CODEOWNER and an unscheduled
+  target instead of invented dates.
 - PyPI publishing now uses OIDC trusted publishing instead of the long-lived
   `PYPI_API_TOKEN` secret. The publish job requests `id-token: write` and the
   `pypa/gh-action-pypi-publish` step no longer passes a password. Publishing

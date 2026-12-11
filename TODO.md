@@ -1,7 +1,8 @@
 # Implementation checklist
 
 This checklist tracks work remaining after the initial scaffold and first
-implementation pass. Completed items are recorded in `CHANGELOG.md` and `PLAN.md`.
+implementation pass. Completed items are recorded in `CHANGELOG.md`; current
+capabilities are summarized in `PLAN.md`.
 
 ## Repository hygiene
 
